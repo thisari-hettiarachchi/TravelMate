@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">TravelMate</string>
+
+    <string name="contentDescription">Onboarding illustration</string>
+
+    <!-- Onboarding 1 -->
+    <string name="onboarding1_title">Welcome to TravelMate</string>
+    <string name="onboarding1_desc">Your perfect companion for memorable travel experiences around the world</string>
+
+    <!-- Onboarding 2 -->
+    <string name="onboarding2_title">Find Beautiful Places Easily</string>
+    <string name="onboarding2_desc">Discover amazing destinations and plan your dream vacation with ease</string>
+
+    <!-- Onboarding 3 -->
+    <string name="onboarding3_title">Plan Your Trips Smartly</string>
+    <string name="onboarding3_desc">Organize your journey efficiently and make the most of your travel time</string>
+
+    <!-- Buttons -->
+    <string name="btn_continue">Continue</string>
+    <string name="btn_skip">Skip</string>
 </resources>
