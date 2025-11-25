@@ -22,11 +22,11 @@
 
         <activity
             android:name=".OnboardingActivity"
-            android:exported="false" />
+            android:exported="true" />
 
         <activity
             android:name=".MainActivity"
-            android:exported="false" />
+            android:exported="true" />
 
     </application>
 

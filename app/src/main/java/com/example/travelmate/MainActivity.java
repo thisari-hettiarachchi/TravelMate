@@ -11,7 +11,6 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        TextView welcomeText = findViewById(R.id.welcomeText);
-        welcomeText.setText(R.string.onboarding1_title);
+
     }
 }
