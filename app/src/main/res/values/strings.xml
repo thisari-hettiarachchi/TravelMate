@@ -7,6 +7,10 @@
 
     <string name="discover">Let's Discover</string>
 
+    <string name="s_country">Select Country</string>
+
+    <string name="seeAll">See All</string>
+
     <string name="country">Sri Lanka</string>
     <string name="country1">Japan</string>
     <string name="country2">America</string>
