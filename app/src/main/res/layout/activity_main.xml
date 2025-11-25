@@ -31,7 +31,8 @@
                     android:src="@drawable/ic_profile"
                     android:background="@drawable/circle_bg"
                     android:scaleType="centerCrop"
-                    android:clipToOutline="true" />
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/profile_image" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -53,15 +54,32 @@
                 android:layout_marginTop="20dp" />
 
             <!-- Country Selection -->
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Select Country"
-                android:textColor="@color/text_dark"
-                android:textStyle="bold"
-                android:textSize="18sp"
-                android:layout_marginTop="15dp" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="25dp"
+                android:paddingHorizontal="16dp">
 
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Select Country"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/seeAllCategories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="See All"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+            <!-- Horizontal Scrollable Countries -->
             <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -71,7 +89,8 @@
                 <LinearLayout
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp">
 
                     <!-- Country 1 -->
                     <LinearLayout
@@ -86,7 +105,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="70dp"
                             android:src="@drawable/srilanka"
-                            android:scaleType="centerCrop" />
+                            android:scaleType="centerCrop"
+                            android:contentDescription="@string/country_srilanka" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -111,7 +131,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="70dp"
                             android:src="@drawable/japan"
-                            android:scaleType="centerCrop" />
+                            android:scaleType="centerCrop"
+                            android:contentDescription="@string/country_japan" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -136,7 +157,8 @@
                             android:layout_width="match_parent"
                             android:layout_height="70dp"
                             android:src="@drawable/usa"
-                            android:scaleType="centerCrop" />
+                            android:scaleType="centerCrop"
+                            android:contentDescription="@string/country_usa" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -168,13 +190,6 @@
                     android:textColor="@color/text_dark"
                     android:textStyle="bold"
                     android:textSize="18sp" />
-
-                <TextView
-                    android:id="@+id/seeAllCategories"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="See All"
-                    android:textSize="16sp"/>
             </LinearLayout>
 
             <!-- Horizontal Scrollable Categories -->
@@ -197,13 +212,14 @@
                         android:orientation="vertical"
                         android:gravity="center"
                         android:background="@drawable/circle_bg"
-                        android:layout_marginEnd="12dp">
+                        android:layout_marginEnd="20dp">
 
                         <ImageView
                             android:layout_width="60dp"
                             android:layout_height="60dp"
                             android:src="@drawable/beach"
-                            android:scaleType="centerInside" />
+                            android:scaleType="centerInside"
+                            android:contentDescription="beach" />
                     </LinearLayout>
 
                     <!-- Mountain Category -->
@@ -213,21 +229,54 @@
                         android:orientation="vertical"
                         android:gravity="center"
                         android:background="@drawable/circle_bg"
-                        android:layout_marginEnd="12dp">
+                        android:layout_marginEnd="20dp">
 
                         <ImageView
-                            android:layout_width="32dp"
-                            android:layout_height="32dp"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
                             android:src="@drawable/mountain"
-                            android:scaleType="centerInside" />
+                            android:scaleType="centerInside"
+                            android:contentDescription="@string/mountain_category" />
+                    </LinearLayout>
+
+                    <!-- Forest Category -->
+                    <LinearLayout
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/circle_bg"
+                        android:layout_marginEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/forest"
+                            android:scaleType="centerInside"
+                            android:contentDescription="@string/forest_category" />
+                    </LinearLayout>
+
+                    <!-- Island Category -->
+                    <LinearLayout
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/circle_bg"
+                        android:layout_marginEnd="20dp">
+
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/island"
+                            android:scaleType="centerInside"
+                            android:contentDescription="@string/island_category" />
                     </LinearLayout>
 
                 </LinearLayout>
             </HorizontalScrollView>
 
-
         </LinearLayout>
     </ScrollView>
-
 
 </RelativeLayout>
