@@ -7,8 +7,8 @@
 
     <ImageView
         android:id="@+id/onboardingImage"
-        android:layout_width="280dp"
-        android:layout_height="280dp"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="60dp"
         android:contentDescription="@string/contentDescription" />
@@ -53,7 +53,7 @@
         android:layout_marginTop="32dp"
         android:text="@string/onboarding1_title"
         android:textColor="@color/text_dark"
-        android:textSize="24sp"
+        android:textSize="30sp"
         android:textStyle="bold"
         android:gravity="center" />
 
