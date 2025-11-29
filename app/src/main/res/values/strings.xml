@@ -16,6 +16,8 @@
     <string name="country2">America</string>
     <string name="country3">India</string>
 
+    <string name="favourite">Favourite Destinations</string>
+
     <!-- Onboarding 1 -->
     <string name="onboarding1_title">Welcome to TravelMate</string>
     <string name="onboarding1_desc">Your perfect companion for memorable travel experiences around the world</string>

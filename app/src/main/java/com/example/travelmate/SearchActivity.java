@@ -23,16 +23,13 @@ public class SearchActivity extends AppCompatActivity {
         bottomNavigationView.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_home) {
-                finish(); // Go back to home (or start HomeActivity)
+                finish();
                 return true;
             } else if (itemId == R.id.nav_search) {
-                // Already in search
                 return true;
             } else if (itemId == R.id.nav_favorites) {
-                // TODO: Open Favorites activity
                 return true;
             } else if (itemId == R.id.nav_profile) {
-                // TODO: Open Profile activity
                 return true;
             }
             return false;
