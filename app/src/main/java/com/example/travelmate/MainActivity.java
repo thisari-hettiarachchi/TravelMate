@@ -1,10 +1,11 @@
 package com.example.travelmate;
 
+import android.content.Intent;
 import android.os.Bundle;
-import androidx.annotation.NonNull;
+
 import androidx.appcompat.app.AppCompatActivity;
+
 import com.google.android.material.bottomnavigation.BottomNavigationView;
-import com.google.android.material.navigation.NavigationBarView;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -23,12 +24,18 @@ public class MainActivity extends AppCompatActivity {
         bottomNavigationView.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_home) {
+                // Already in Home, do nothing
                 return true;
             } else if (itemId == R.id.nav_search) {
+                // Open SearchActivity
+                Intent intent = new Intent(MainActivity.this, SearchActivity.class);
+                startActivity(intent);
                 return true;
             } else if (itemId == R.id.nav_favorites) {
+                // TODO: Open Favorites activity
                 return true;
             } else if (itemId == R.id.nav_profile) {
+                // TODO: Open Profile activity
                 return true;
             }
             return false;
