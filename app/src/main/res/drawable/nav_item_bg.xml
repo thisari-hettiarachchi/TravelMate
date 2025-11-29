@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- When item is selected -->
+    <item android:state_checked="true">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="oval">
+            <size android:width="50dp" android:height="50dp"/>
+            <solid android:color="@color/primary_blue"/>
+        </shape>
+    </item>
+
+    <!-- When item is NOT selected -->
+    <item>
+        <shape xmlns:android="http://schemas.android.com/apk/res/android"
+            android:shape="oval">
+            <size android:width="50dp" android:height="50dp"/>
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+
+</selector>
+
+
+

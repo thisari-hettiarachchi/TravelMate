@@ -14,6 +14,7 @@
     <string name="country">Sri Lanka</string>
     <string name="country1">Japan</string>
     <string name="country2">America</string>
+    <string name="country3">India</string>
 
     <!-- Onboarding 1 -->
     <string name="onboarding1_title">Welcome to TravelMate</string>
