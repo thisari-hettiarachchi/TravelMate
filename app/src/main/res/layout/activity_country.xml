@@ -3,55 +3,189 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
-    android:id="@+id/welcomeText">
+    android:background="@color/white">
 
-    <LinearLayout
+    <!-- Scrollable content -->
+    <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="80dp"
-        android:paddingHorizontal="16dp">
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNavigation"
+        android:fillViewport="true">
 
-        <ImageView
-            android:id="@+id/notification"
-            android:layout_width="20dp"
-            android:layout_height="20dp"
-            android:src="@drawable/left"
-            android:layout_marginLeft="15dp"
-            android:clipToOutline="true" />
-
-        <TextView
-            android:layout_width="0dp"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/country"
-            android:textColor="@color/text_dark"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textAlignment="center"/>
+            android:orientation="vertical">
 
-        <ImageView
-            android:id="@+id/notification"
-            android:layout_width="20dp"
-            android:layout_height="20dp"
-            android:src="@drawable/share"
-            android:layout_marginLeft="5dp"
-            android:clipToOutline="true"
-            android:layout_marginRight="20dp"/>
+            <!-- Top Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="80dp"
+                android:paddingHorizontal="16dp">
 
-        <ImageView
-            android:id="@+id/notification"
-            android:layout_width="20dp"
-            android:layout_height="20dp"
-            android:src="@drawable/favourite"
-            android:layout_marginLeft="15dp"
-            android:clipToOutline="true" />
+                <ImageView
+                    android:id="@+id/backIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/left"
+                    android:layout_marginLeft="15dp"
+                    android:clipToOutline="true" />
 
-    </LinearLayout>
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/country"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textAlignment="center"/>
 
+                <ImageView
+                    android:id="@+id/shareIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/share"
+                    android:layout_marginLeft="5dp"
+                    android:clipToOutline="true"
+                    android:layout_marginRight="20dp"/>
 
+                <ImageView
+                    android:id="@+id/favouriteIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/favourite"
+                    android:layout_marginLeft="15dp"
+                    android:clipToOutline="true" />
+            </LinearLayout>
+
+            <!-- Country Image -->
+            <ImageView
+                android:id="@+id/sriLankaImage"
+                android:layout_width="300dp"
+                android:layout_height="400dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/circle_bg"
+                android:src="@drawable/srilanka1"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:layout_gravity="center"/>
+
+            <!-- Country Name and Description -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:paddingStart="25dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    android:id="@+id/countryName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sri Lanka"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"
+                    android:textAlignment="viewStart"/>
+
+                <TextView
+                    android:id="@+id/countryDescription"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sl_des"
+                    android:textSize="14sp"
+                    android:layout_marginTop="6dp"
+                    android:textAlignment="viewStart"/>
+            </LinearLayout>
+
+            <!-- Country Selection Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/destinations"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/seeAllCategories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/seeAll"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+            <!-- Horizontal Scrollable Countries -->
+            <HorizontalScrollView
+                android:id="@+id/countryScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:scrollbars="none"
+                android:overScrollMode="always">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <!-- 1 -->
+                    <LinearLayout
+                        android:layout_width="340dp"
+                        android:layout_height="280dp"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp"
+                            android:src="@drawable/colombo"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/rounded_image"
+                            android:clipToOutline="true"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Colombo"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Western Province, Sri Lanka"
+                            android:textColor="@color/text_dark"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
