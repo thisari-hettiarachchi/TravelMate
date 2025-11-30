@@ -3,21 +3,6 @@
 
     <string name="contentDescription">Onboarding illustration</string>
 
-    <string name="home_welcome">Hello, Traveler!</string>
-
-    <string name="discover">Start Exploring</string>
-
-    <string name="s_country">Select Country</string>
-
-    <string name="seeAll">See All</string>
-
-    <string name="country">Sri Lanka</string>
-    <string name="country1">Japan</string>
-    <string name="country2">America</string>
-    <string name="country3">India</string>
-
-    <string name="favourite">Favourite Destinations</string>
-
     <!-- Onboarding 1 -->
     <string name="onboarding1_title">Welcome to TravelMate</string>
     <string name="onboarding1_desc">Your perfect companion for memorable travel experiences around the world</string>
@@ -33,4 +18,37 @@
     <!-- Buttons -->
     <string name="btn_continue">Continue</string>
     <string name="btn_skip">Skip</string>
+
+    <!-- Login Page -->
+    <string name="welcome">Welcome</string>
+
+    <string name="login">Login</string>
+
+    <string name="psw">Password</string>
+
+    <string name="uname">Username</string>
+
+    <!-- Home Page -->
+    <string name="home_welcome">Hello, Traveler!</string>
+
+    <string name="discover">Start Exploring</string>
+
+    <string name="s_country">Select Country</string>
+
+    <string name="seeAll">See All</string>
+
+    <string name="country">Sri Lanka</string>
+    <string name="country1">Japan</string>
+    <string name="country2">America</string>
+    <string name="country3">India</string>
+
+    <string name="featured">Featured Destinations</string>
+
+    <!-- Favourite Page -->
+    <string name="favourite">Favourite Destinations</string>
+
+    <!-- Search Page -->
+    <string name="popular">Popular Destinations</string>
+
+
 </resources>

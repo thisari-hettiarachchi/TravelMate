@@ -17,8 +17,9 @@ public class MainActivity extends AppCompatActivity {
 
         bottomNavigationView.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
+
             if (itemId == R.id.nav_home) {
-                return true; // Already on Home
+                return true;
             } else if (itemId == R.id.nav_search) {
                 startActivity(new Intent(this, SearchActivity.class));
                 finish();
@@ -32,6 +33,7 @@ public class MainActivity extends AppCompatActivity {
                 finish();
                 return true;
             }
+
             return false;
         });
     }
