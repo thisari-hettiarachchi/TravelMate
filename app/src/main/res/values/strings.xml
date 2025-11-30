@@ -50,12 +50,17 @@
     <!-- Search Page -->
     <string name="popular">Popular Destinations</string>
 
-    <string name="sl_des">Sri Lanka – the “Pearl of the Indian Ocean” – is a tropical island known
+    <string name="sl_des">The “Pearl of the Indian Ocean” is a tropical island known
         for its stunning beaches, lush tea plantations, and rich cultural heritage. From ancient
         temples and UNESCO World Heritage sites to vibrant festivals and wildlife safaris, Sri Lanka
         offers a mix of adventure, nature, and history. Its warm people, diverse landscapes, and
         tropical climate make it a must-visit destination.</string>
 
     <string name="destinations">Destinations</string>
+
+    <string name="hotels">Hotels</string>
+
+    <string name="things">Things to Do</string>
+    <string name="sub_things">Places to see, ways to wander and signature experiences that define Sri Lanka</string>
 
 </resources>

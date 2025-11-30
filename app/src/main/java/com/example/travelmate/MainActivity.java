@@ -2,6 +2,7 @@ package com.example.travelmate;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
@@ -35,6 +36,14 @@ public class MainActivity extends AppCompatActivity {
             }
 
             return false;
+        });
+
+        // Click listener for Sri Lanka card
+        View sriLankaCard = findViewById(R.id.countrySriLanka);
+        sriLankaCard.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, CountryActivity.class);
+            intent.putExtra("country_name", "Sri Lanka");
+            startActivity(intent);
         });
     }
 }
