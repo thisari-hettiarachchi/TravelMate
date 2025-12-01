@@ -89,7 +89,7 @@
                     android:id="@+id/countryName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Sri Lanka"
+                    android:text="@string/country"
                     android:textSize="20sp"
                     android:textStyle="bold"
                     android:textColor="@color/text_dark"
@@ -124,7 +124,7 @@
                     android:textStyle="bold" />
 
                 <TextView
-                    android:id="@+id/seeAllCategories"
+                    android:id="@+id/seeAllDestinations"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/seeAll"
@@ -167,7 +167,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Colombo"
+                            android:text="@string/colombo"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -176,7 +176,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Western Province, Sri Lanka"
+                            android:text="@string/western"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:layout_marginTop="6dp" />
@@ -201,7 +201,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Galle"
+                            android:text="@string/galle"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -210,7 +210,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Southern Province, Sri Lanka"
+                            android:text="@string/southern"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:layout_marginTop="6dp" />
@@ -235,7 +235,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Kandy"
+                            android:text="@string/kandy"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -244,7 +244,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Central Province, Sri Lanka"
+                            android:text="@string/central"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:layout_marginTop="6dp" />
@@ -269,7 +269,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Sigiriya"
+                            android:text="@string/sigiriya"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -278,7 +278,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Central Province, Sri Lanka"
+                            android:text="@string/central"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:layout_marginTop="6dp" />
@@ -317,7 +317,7 @@
 
             <!-- Horizontal Scrollable Hotels -->
             <HorizontalScrollView
-                android:id="@+id/countryScrollView2"
+                android:id="@+id/hotelScrollView"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
@@ -351,7 +351,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Heritange Kandalama"
+                            android:text="@string/kandalama"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -380,7 +380,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Visit"
+                                    android:text="@string/visit"
                                     android:textSize="13sp"
                                     android:textColor="#777777" />
                             </LinearLayout>
@@ -394,12 +394,12 @@
                                     android:layout_width="60dp"
                                     android:layout_height="20dp"
                                     android:src="@drawable/rating"
-                                    android:tint="#FFD700" />
+                                    android:tint="@color/yellow" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="4.5"
+                                    android:text="@string/rating"
                                     android:textSize="12sp"
                                     android:textColor="@color/text_dark"
                                     android:layout_marginStart="4dp"/>
@@ -410,7 +410,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Price from: $150/night"
+                            android:text="@string/price"
                             android:textColor="@color/primary_blue"
                             android:textSize="14sp"
                             android:textStyle="bold"
@@ -425,7 +425,7 @@
                             android:background="@drawable/rounded_button"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
-                            android:text="Check Availability"
+                            android:text="@string/availability"
                             android:textColor="@android:color/white" />
 
                     </LinearLayout>
@@ -450,7 +450,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Hotel Sigiriya"
+                            android:text="@string/hotelSigiriya"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -479,7 +479,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Visit"
+                                    android:text="@string/visit"
                                     android:textSize="13sp"
                                     android:textColor="#777777" />
                             </LinearLayout>
@@ -524,7 +524,7 @@
                             android:background="@drawable/rounded_button"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
-                            android:text="Check Availability"
+                            android:text="@string/availability"
                             android:textColor="@android:color/white" />
 
                     </LinearLayout>
@@ -549,7 +549,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="The Kingsbury Hotel"
+                            android:text="@string/kingsbury"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -578,7 +578,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Visit"
+                                    android:text="@string/visit"
                                     android:textSize="13sp"
                                     android:textColor="#777777" />
                             </LinearLayout>
@@ -597,7 +597,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="4.5"
+                                    android:text="@string/rating"
                                     android:textSize="12sp"
                                     android:textColor="@color/text_dark"
                                     android:layout_marginStart="4dp"/>
@@ -623,7 +623,7 @@
                             android:background="@drawable/rounded_button"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
-                            android:text="Check Availability"
+                            android:text="@string/availability"
                             android:textColor="@android:color/white" />
 
                     </LinearLayout>
@@ -648,7 +648,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Jetwing Yala"
+                            android:text="@string/jetwing"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -677,7 +677,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Visit"
+                                    android:text="@string/visit"
                                     android:textSize="13sp"
                                     android:textColor="#777777" />
                             </LinearLayout>
@@ -696,7 +696,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="4.5"
+                                    android:text="@string/rating"
                                     android:textSize="12sp"
                                     android:textColor="@color/text_dark"
                                     android:layout_marginStart="4dp"/>
@@ -722,7 +722,7 @@
                             android:background="@drawable/rounded_button"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
-                            android:text="Check Availability"
+                            android:text="@string/availability"
                             android:textColor="@android:color/white" />
 
                     </LinearLayout>
@@ -748,7 +748,7 @@
                     android:textStyle="bold" />
 
                 <TextView
-                    android:id="@+id/seeAllHotels"
+                    android:id="@+id/seeAllThings"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/seeAll"
@@ -813,7 +813,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Temple of the Sacred Tooth Relic"
+                                android:text="@string/toothRelic"
                                 android:textSize="15sp"
                                 android:textColor="@color/text_dark"
                                 android:textStyle="bold" />
@@ -821,7 +821,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Kandy, Sri Lanka"
+                                android:text="@string/kandySL"
                                 android:textSize="14sp"
                                 android:textColor="@color/text_grey"
                                 android:layout_marginTop="8dp"/>
@@ -829,7 +829,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Religious Sites"
+                                android:text="@string/religious"
                                 android:textSize="13sp"
                                 android:textColor="@color/blue_end"
                                 android:layout_marginTop="8dp"/>
@@ -863,7 +863,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Pidurangala Rock"
+                                android:text="@string/pidurangala"
                                 android:textSize="15sp"
                                 android:textColor="@color/text_dark"
                                 android:textStyle="bold" />
@@ -871,7 +871,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Sigiriya, Sri Lanka"
+                                android:text="@string/SigiriyaSL"
                                 android:textSize="13sp"
                                 android:textColor="@color/text_grey"
                                 android:layout_marginTop="8dp"/>
@@ -879,7 +879,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Point of Interest and Landmarks"
+                                android:text="@string/landmarks"
                                 android:textSize="13sp"
                                 android:textColor="@color/blue_end"
                                 android:layout_marginTop="8dp"/>
@@ -912,7 +912,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Coconut Tree Hill"
+                                android:text="@string/treeHill"
                                 android:textSize="15sp"
                                 android:textColor="@color/text_dark"
                                 android:textStyle="bold" />
@@ -958,7 +958,7 @@
                     android:textStyle="bold" />
 
                 <TextView
-                    android:id="@+id/seeAllHotels"
+                    android:id="@+id/seeAllExperinces"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/seeAll"

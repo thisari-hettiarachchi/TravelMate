@@ -68,7 +68,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Hotels"
+                    android:text="@string/hotels"
                     android:textSize="14sp"
                     android:textColor="@color/text_dark"
                     android:layout_marginStart="8dp"
@@ -95,7 +95,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Countries"
+                    android:text="@string/countries"
                     android:textSize="14sp"
                     android:textColor="@color/text_dark"
                     android:layout_marginStart="8dp"
@@ -122,7 +122,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Destinations"
+                    android:text="@string/destinations"
                     android:textSize="14sp"
                     android:textColor="@color/text_dark"
                     android:layout_marginStart="8dp"
@@ -149,7 +149,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Things to Do"
+                    android:text="@string/things"
                     android:textSize="14sp"
                     android:textColor="@color/text_dark"
                     android:layout_marginStart="8dp"
@@ -177,7 +177,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Must Experiences"
+                    android:text="@string/mExperience"
                     android:textSize="14sp"
                     android:textColor="@color/text_dark"
                     android:layout_marginStart="8dp"
@@ -234,7 +234,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Jungle Beach"
+                        android:text="@string/jungleBeach"
                         android:textSize="15sp"
                         android:textColor="@color/text_dark"
                         android:textStyle="bold" />
@@ -256,7 +256,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Galle, Sri Lanka"
+                            android:text="@string/galleSL"
                             android:textSize="13sp"
                             android:textColor="#777777" />
                     </LinearLayout>
@@ -278,7 +278,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="4.8"
+                            android:text="@string/rating"
                             android:textSize="13sp"
                             android:textColor="#FFA500" />
                     </LinearLayout>
@@ -324,7 +324,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="San Francisco"
+                        android:text="@string/sanFrancisco"
                         android:textSize="15sp"
                         android:textColor="@color/text_dark"
                         android:textStyle="bold" />
@@ -345,7 +345,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="San Francisco, USA"
+                            android:text="@string/sanFranciscoUSA"
                             android:textSize="13sp"
                             android:textColor="#777777" />
                     </LinearLayout>
@@ -367,7 +367,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="4.8"
+                            android:text="@string/rating"
                             android:textSize="13sp"
                             android:textColor="#FFA500" />
                     </LinearLayout>

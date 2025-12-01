@@ -64,6 +64,7 @@
     <string name="sub_things">Places to see, ways to wander and signature experiences that define Sri Lanka</string>
 
     <string name="experience">Must Experience in Sri Lanka</string>
+    <string name="mExperience">Must Experience</string>
     <string name="sub_experience">Book these experiences for a close up look at Sri Lanka</string>
 
     <string name="categories">Categories</string>
@@ -73,4 +74,55 @@
     <string name="discount">Get 5% back in trip cash on hotels in Sri Lanka</string>
 
     <string name="find">Find Hotel</string>
+
+    <string name="colombo">Colombo</string>
+    <string name="western">Western Province, Sri Lanka</string>
+
+    <string name="galle">Galle</string>
+    <string name="southern">Southern Province, Sri Lanka</string>
+
+    <string name="kandy">Kandy</string>
+    <string name="central">Central Province, Sri Lanka</string>
+
+    <string name="sigiriya">Sigiriya</string>
+
+    <string name="kandalama">Heritange Kandalama</string>
+
+    <string name="visit">Visit</string>
+
+    <string name="rating">4.5</string>
+
+    <string name="price">Price from: $150/night</string>
+
+    <string name="availability">Check Availability</string>
+
+    <string name="hotelSigiriya">Hotel Sigiriya</string>
+
+    <string name="kingsbury">The Kingsbury Hotel</string>
+
+    <string name="jetwing">Jetwing Yala</string>
+
+    <string name="toothRelic">Temple of the Sacred Tooth Relic</string>
+
+    <string name="kandySL">Kandy, Sri Lanka</string>
+
+    <string name="religious">Religious Sites</string>
+
+    <string name="pidurangala">Pidurangala Rock</string>
+
+    <string name="SigiriyaSL">Sigiriya, Sri Lanka</string>
+
+    <string name="galleSL">Galle, Sri Lanka</string>
+
+    <string name="landmarks">Point of Interest and Landmarks</string>
+
+    <string name="treeHill">Coconut Tree Hill</string>
+
+    <string name="countries">Countries</string>
+
+    <string name="jungleBeach">Jungle Beach</string>
+
+    <string name="sanFrancisco">San Francisco</string>
+
+    <string name="sanFranciscoUSA">San Francisco, USA</string>
 </resources>
