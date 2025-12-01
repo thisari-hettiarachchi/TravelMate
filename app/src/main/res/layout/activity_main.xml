@@ -175,6 +175,33 @@
                         <ImageView
                             android:layout_width="match_parent"
                             android:layout_height="110dp"
+                            android:src="@drawable/india"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/rounded_image"
+                            android:clipToOutline="true" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/country3"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                    <!-- Country 3 -->
+                    <LinearLayout
+                        android:layout_width="140dp"
+                        android:layout_height="160dp"
+                        android:orientation="vertical"
+                        android:background="@drawable/country_card"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="110dp"
                             android:src="@drawable/japan"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
@@ -190,7 +217,7 @@
                             android:layout_marginTop="6dp" />
                     </LinearLayout>
 
-                    <!-- Country 3 -->
+                    <!-- Country 4 -->
                     <LinearLayout
                         android:layout_width="140dp"
                         android:layout_height="160dp"
@@ -217,32 +244,6 @@
                             android:layout_marginTop="6dp" />
                     </LinearLayout>
 
-                    <!-- Country 4 -->
-                    <LinearLayout
-                        android:layout_width="140dp"
-                        android:layout_height="160dp"
-                        android:orientation="vertical"
-                        android:background="@drawable/country_card"
-                        android:padding="10dp"
-                        android:layout_marginEnd="10dp">
-
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="110dp"
-                            android:src="@drawable/india"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/country3"
-                            android:textColor="@color/text_dark"
-                            android:textStyle="bold"
-                            android:textSize="14sp"
-                            android:layout_marginTop="6dp" />
-                    </LinearLayout>
                 </LinearLayout>
             </HorizontalScrollView>
 

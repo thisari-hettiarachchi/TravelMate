@@ -291,7 +291,7 @@
                     android:layout_height="20dp"
                     android:src="@drawable/favourite1"
                     android:layout_marginStart="10dp"
-                    android:tint="#FF1744"
+                    app:tint="@color/red"
                     android:gravity="center_vertical" />
 
             </LinearLayout>
@@ -379,7 +379,7 @@
                     android:layout_height="20dp"
                     android:src="@drawable/favourite1"
                     android:layout_marginStart="10dp"
-                    android:tint="#FF1744"
+                    app:tint="@color/red"
                     android:gravity="center_vertical" />
 
             </LinearLayout>
