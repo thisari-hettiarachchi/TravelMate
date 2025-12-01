@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
@@ -6,6 +5,7 @@
     android:background="@color/white"
     android:id="@+id/welcomeText">
 
+    <!-- Top header with back/notification -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -34,6 +34,159 @@
 
     </LinearLayout>
 
+    <!-- Horizontal Category Scroll -->
+    <HorizontalScrollView
+        android:id="@+id/categoryScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="130dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Category Item: Hotels -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/category_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/hotel_icon"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hotels"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="8dp"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+            <!-- Category Item: Countries -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/category_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/country_icon"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Countries"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="8dp"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+            <!-- Category Item: Destinations -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/category_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/destination_icon"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Destinations"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="8dp"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+            <!-- Category Item: Things to Do -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/category_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/things_icon"
+                    android:scaleType="centerCrop"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Things to Do"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="8dp"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+            <!-- Category Item: Must Experiences -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/category_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/experience_icon"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Must Experiences Icon"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Must Experiences"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_dark"
+                    android:layout_marginStart="8dp"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </HorizontalScrollView>
 
     <!-- Favourite Items Grid -->
     <GridLayout
@@ -42,15 +195,16 @@
         android:columnCount="2"
         android:rowCount="3"
         android:padding="16dp"
-        android:layout_marginTop="90dp">
+        android:layout_below="@id/categoryScroll"
+        android:layout_marginTop="10dp">
 
-        <!-- Favourite Items -->
+        <!-- Favourite Items (same as your code) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="16dp"
-            android:layout_marginTop="15dp">
+            android:layout_marginTop="10dp">
 
             <!-- Item 1 -->
             <LinearLayout
@@ -67,7 +221,6 @@
                     android:layout_height="match_parent"
                     android:src="@drawable/junglebeach"
                     android:scaleType="centerCrop" />
-
 
                 <!-- DETAILS -->
                 <LinearLayout
@@ -108,7 +261,6 @@
                             android:textColor="#777777" />
                     </LinearLayout>
 
-
                     <!-- RATING -->
                     <LinearLayout
                         android:layout_width="wrap_content"
@@ -144,8 +296,6 @@
 
             </LinearLayout>
 
-
-
             <!-- Item 2 -->
             <LinearLayout
                 android:layout_width="match_parent"
@@ -161,7 +311,6 @@
                     android:layout_height="match_parent"
                     android:src="@drawable/sanfrancisco"
                     android:scaleType="centerCrop" />
-
 
                 <!-- DETAILS -->
                 <LinearLayout
@@ -238,7 +387,6 @@
         </LinearLayout>
 
     </GridLayout>
-
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
