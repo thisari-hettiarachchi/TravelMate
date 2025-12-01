@@ -65,4 +65,12 @@
 
     <string name="experience">Must Experience in Sri Lanka</string>
     <string name="sub_experience">Book these experiences for a close up look at Sri Lanka</string>
+
+    <string name="categories">Categories</string>
+    <string name="ella">Ella</string>
+    <string name="maldives">Maldives</string>
+
+    <string name="discount">Get 5% back in trip cash on hotels in Sri Lanka</string>
+
+    <string name="find">Find Hotel</string>
 </resources>
