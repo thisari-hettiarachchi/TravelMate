@@ -125,4 +125,8 @@
     <string name="sanFrancisco">San Francisco</string>
 
     <string name="sanFranciscoUSA">San Francisco, USA</string>
+
+    <string name="beaches">Beaches Around the World</string>
+    <string name="popularBeaches">Popular Beaches</string>
+    <string name="beachSub">Discover the most beautiful beaches in Sri Lanka</string>
 </resources>

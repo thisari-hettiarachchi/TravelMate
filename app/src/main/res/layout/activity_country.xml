@@ -156,13 +156,29 @@
                         android:padding="10dp"
                         android:layout_marginEnd="10dp">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="210dp"
-                            android:src="@drawable/colombo"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"/>
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/colombo"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -180,7 +196,9 @@
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:layout_marginTop="6dp" />
+
                     </LinearLayout>
+
 
                     <!-- 2 -->
                     <LinearLayout
@@ -190,13 +208,29 @@
                         android:padding="10dp"
                         android:layout_marginEnd="10dp">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="210dp"
-                            android:src="@drawable/galle"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"/>
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/galle"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -224,13 +258,29 @@
                         android:padding="10dp"
                         android:layout_marginEnd="10dp">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="210dp"
-                            android:src="@drawable/kandy"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"/>
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/kandy"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -258,13 +308,29 @@
                         android:padding="10dp"
                         android:layout_marginEnd="10dp">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="210dp"
-                            android:src="@drawable/sigiriya"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"/>
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/sigiriya"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -340,13 +406,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="140dp"
-                            android:src="@drawable/kandalama"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/kandalama"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -439,13 +521,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="140dp"
-                            android:src="@drawable/hsigiriya"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/hsigiriya"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -538,13 +636,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="140dp"
-                            android:src="@drawable/kings"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/kings"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -637,13 +751,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="140dp"
-                            android:src="@drawable/jetwing"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/jetwing"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -787,155 +917,212 @@
                     android:orientation="vertical"
                     android:padding="16dp">
 
-                    <LinearLayout
+                    <!-- item 1 -->
+                    <FrameLayout
                         android:layout_width="match_parent"
                         android:layout_height="120dp"
-                        android:layout_marginBottom="15dp"
-                        android:orientation="horizontal"
-                        android:padding="10dp">
-
-                        <ImageView
-                            android:layout_width="110dp"
-                            android:layout_height="match_parent"
-                            android:src="@drawable/tooth"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                        android:layout_marginBottom="15dp">
 
                         <LinearLayout
-                            android:layout_width="0dp"
+                            android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:layout_weight="1"
-                            android:orientation="vertical"
-                            android:paddingLeft="12dp"
-                            android:gravity="center_vertical">
+                            android:orientation="horizontal"
+                            android:padding="10dp">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/toothRelic"
-                                android:textSize="15sp"
-                                android:textColor="@color/text_dark"
-                                android:textStyle="bold" />
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/tooth"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/kandySL"
-                                android:textSize="14sp"
-                                android:textColor="@color/text_grey"
-                                android:layout_marginTop="8dp"/>
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/religious"
-                                android:textSize="13sp"
-                                android:textColor="@color/blue_end"
-                                android:layout_marginTop="8dp"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/toothRelic"
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/kandySL"
+                                    android:textSize="14sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/religious"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
                         </LinearLayout>
 
-                    </LinearLayout>
+                        <ImageView
+                            android:id="@+id/fav_tooth"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            android:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
 
-                    <LinearLayout
+                    </FrameLayout>
+
+                    <!-- item 2 -->
+                    <FrameLayout
                         android:layout_width="match_parent"
                         android:layout_height="120dp"
-                        android:layout_marginBottom="15dp"
-                        android:orientation="horizontal"
-                        android:padding="10dp">
-
-                        <ImageView
-                            android:layout_width="110dp"
-                            android:layout_height="match_parent"
-                            android:src="@drawable/pidurangala"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                        android:layout_marginBottom="15dp">
 
                         <LinearLayout
-                            android:layout_width="0dp"
+                            android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:layout_weight="1"
-                            android:orientation="vertical"
-                            android:paddingLeft="12dp"
-                            android:gravity="center_vertical">
+                            android:orientation="horizontal"
+                            android:padding="10dp">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/pidurangala"
-                                android:textSize="15sp"
-                                android:textColor="@color/text_dark"
-                                android:textStyle="bold" />
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/pidurangala"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/SigiriyaSL"
-                                android:textSize="13sp"
-                                android:textColor="@color/text_grey"
-                                android:layout_marginTop="8dp"/>
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/landmarks"
-                                android:textSize="13sp"
-                                android:textColor="@color/blue_end"
-                                android:layout_marginTop="8dp"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/pidurangala"
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/SigiriyaSL"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/landmarks"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
                         </LinearLayout>
-                    </LinearLayout>
 
-                    <LinearLayout
+                        <ImageView
+                            android:id="@+id/fav_pidurangala"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            android:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
+
+                    </FrameLayout>
+
+                    <!-- item 3 -->
+                    <FrameLayout
                         android:layout_width="match_parent"
                         android:layout_height="120dp"
-                        android:layout_marginBottom="15dp"
-                        android:orientation="horizontal"
-                        android:padding="10dp">
-
-                        <ImageView
-                            android:layout_width="110dp"
-                            android:layout_height="match_parent"
-                            android:src="@drawable/treehill"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                        android:layout_marginBottom="15dp">
 
                         <LinearLayout
-                            android:layout_width="0dp"
+                            android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:layout_weight="1"
-                            android:orientation="vertical"
-                            android:paddingLeft="12dp"
-                            android:gravity="center_vertical">
+                            android:orientation="horizontal"
+                            android:padding="10dp">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="@string/treeHill"
-                                android:textSize="15sp"
-                                android:textColor="@color/text_dark"
-                                android:textStyle="bold" />
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/treehill"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Mirissa, Sri Lanka"
-                                android:textSize="13sp"
-                                android:textColor="@color/text_grey"
-                                android:layout_marginTop="8dp"/>
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Lookouts"
-                                android:textSize="13sp"
-                                android:textColor="@color/blue_end"
-                                android:layout_marginTop="8dp"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/treeHill"
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Mirissa, Sri Lanka"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Lookouts"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
                         </LinearLayout>
-                    </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/fav_treehill"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            android:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
+
+                    </FrameLayout>
 
                 </LinearLayout>
+
             </ScrollView>
 
 
@@ -1008,13 +1195,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="240dp"
-                            android:src="@drawable/yala"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="240dp"
+                                android:src="@drawable/yala"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -1074,13 +1277,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="240dp"
-                            android:src="@drawable/knuckles"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="240dp"
+                                android:src="@drawable/knuckles"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -1140,13 +1359,29 @@
                         android:layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
-                        <ImageView
+                        <FrameLayout
                             android:layout_width="match_parent"
-                            android:layout_height="240dp"
-                            android:src="@drawable/rafting"
-                            android:scaleType="centerCrop"
-                            android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="240dp"
+                                android:src="@drawable/rafting"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_ella"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                android:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
 
                         <TextView
                             android:layout_width="wrap_content"
