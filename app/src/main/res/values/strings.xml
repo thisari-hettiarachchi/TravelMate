@@ -144,4 +144,24 @@
     <string name="recommend">Recommend</string>
 
     <string name="waterRafting">Water Rafting in Kithulgala</string>
+
+    <string name="arugam">Arugam Bay Beach</string>
+
+    <string name="clearwater">Clearwater Beach</string>
+
+    <string name="florida">Florida, USA</string>
+
+    <string name="unawatuna">Unawatuna</string>
+
+    <string name="veligandu">Veligandu Island Beach, Maldives</string>
+
+    <string name="mirissabeach">Mirissa Beach, Sri Lanka</string>
+
+    <string name="surf">Surfing</string>
+
+    <string name="kutabeach">Kuta Beach, Indonesia</string>
+
+    <string name="glass">Glass Kayak</string>
+
+    <string name="southBeach">South Beach, USA</string>
 </resources>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
-    android:fillViewport="true">
+    android:background="@color/white">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -24,7 +24,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@drawable/left"
-                android:layout_marginLeft="15dp"
+                android:layout_marginStart="15dp"
                 android:clipToOutline="true" />
 
             <TextView
@@ -35,7 +35,7 @@
                 android:textColor="@color/text_dark"
                 android:textSize="18sp"
                 android:textStyle="bold"
-                android:textAlignment="center"/>
+                android:textAlignment="center" />
 
         </LinearLayout>
 
@@ -59,7 +59,8 @@
                 android:layout_width="22dp"
                 android:layout_height="22dp"
                 android:src="@drawable/search"
-                android:layout_marginEnd="8dp"/>
+                android:layout_marginEnd="8dp"
+                android:contentDescription="Search Icon" />
 
             <EditText
                 android:id="@+id/search_bar"
@@ -96,7 +97,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/seeAll"
-                android:textSize="16sp"/>
+                android:textSize="16sp" />
         </LinearLayout>
 
         <LinearLayout
@@ -114,207 +115,211 @@
                 android:text="@string/beachSub"
                 android:textColor="@color/text_grey"
                 android:textSize="12sp"
-                android:paddingRight="50dp"
-                android:textStyle="bold"/>
+                android:paddingEnd="50dp"
+                android:textStyle="bold" />
         </LinearLayout>
 
-    <HorizontalScrollView
-        android:id="@+id/beachScrollView"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:scrollbars="none"
-        android:overScrollMode="always">
-
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp">
-
-        <!-- 1 -->
-        <LinearLayout
-            android:layout_width="220dp"
+        <HorizontalScrollView
+            android:id="@+id/beachScrollView"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="10dp"
-            android:layout_marginEnd="16dp"
-            android:background="@drawable/country_card">
-
-            <FrameLayout
-                android:layout_width="match_parent"
-                android:layout_height="240dp">
-
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="230dp"
-                    android:src="@drawable/arugambay"
-                    android:scaleType="centerCrop"
-                    android:background="@drawable/rounded_image"
-                    android:clipToOutline="true" />
-
-                <ImageView
-                    android:id="@+id/fav_beach"
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:src="@drawable/heart"
-                    app:tint="@color/red"
-                    android:layout_gravity="top|end"
-                    android:layout_margin="6dp"
-                    android:background="@drawable/circle_white_bg"
-                    android:padding="8dp" />
-            </FrameLayout>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Arugam Bay Beach"
-                android:textColor="@color/text_dark"
-                android:textStyle="bold"
-                android:textSize="14sp"
-                android:layout_marginTop="8dp" />
+            android:layout_marginTop="12dp"
+            android:scrollbars="none"
+            android:overScrollMode="always">
 
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginTop="8dp">
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <!-- 1 -->
+                <LinearLayout
+                    android:layout_width="220dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/country_card">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="240dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="230dp"
+                            android:src="@drawable/arugambay"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/rounded_image"
+                            android:clipToOutline="true"
+                            android:contentDescription="Arugam Bay" />
+
+                        <ImageView
+                            android:id="@+id/fav_beach"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|end"
+                            android:layout_margin="6dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
+                    </FrameLayout>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string.amparaSL"
-                        android:textSize="13sp"
-                        android:textColor="@color/text_dark" />
+                        android:text="@string/arugam"
+                        android:textColor="@color/text_dark"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp" />
 
-            </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
 
-        </LinearLayout>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/amparaSL"
+                            android:textSize="13sp"
+                            android:textColor="@color/text_dark" />
+                    </LinearLayout>
 
-        <!-- 2 -->
-        <LinearLayout
-            android:layout_width="220dp"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="10dp"
-            android:layout_marginEnd="16dp"
-            android:background="@drawable/country_card">
+                </LinearLayout>
 
-            <FrameLayout
-                android:layout_width="match_parent"
-                android:layout_height="240dp">
-
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="230dp"
-                    android:src="@drawable/clearwater"
-                    android:scaleType="centerCrop"
-                    android:background="@drawable/rounded_image"
-                    android:clipToOutline="true" />
-
-                <ImageView
-                    android:id="@+id/fav_beach1"
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:src="@drawable/heart"
-                    android:tint="@color/red"
-                    android:layout_gravity="top|end"
-                    android:layout_margin="6dp"
-                    android:background="@drawable/circle_white_bg"
-                    android:padding="8dp" />
-            </FrameLayout>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Clearwater Beach"
-                android:textColor="@color/text_dark"
-                android:textStyle="bold"
-                android:textSize="14sp"
-                android:layout_marginTop="8dp" />
-
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginTop="8dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
+                <!-- 2 -->
+                <LinearLayout
+                    android:layout_width="220dp"
                     android:layout_height="wrap_content"
-                    android:text="Florida, USA"
-                    android:textSize="13sp"
-                    android:textColor="@color/text_dark" />
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/country_card">
 
-            </LinearLayout>
-        </LinearLayout>
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="240dp">
 
-        <!-- 3 -->
-        <LinearLayout
-            android:layout_width="220dp"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="10dp"
-            android:layout_marginEnd="16dp"
-            android:background="@drawable/country_card">
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="230dp"
+                            android:src="@drawable/clearwater"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/rounded_image"
+                            android:clipToOutline="true"
+                            android:contentDescription="Clearwater Beach" />
 
-            <FrameLayout
-                android:layout_width="match_parent"
-                android:layout_height="240dp">
+                        <ImageView
+                            android:id="@+id/fav_beach1"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|end"
+                            android:layout_margin="6dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
+                    </FrameLayout>
 
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="230dp"
-                    android:src="@drawable/unwatuna"
-                    android:scaleType="centerCrop"
-                    android:background="@drawable/rounded_image"
-                    android:clipToOutline="true" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/clearwater"
+                        android:textColor="@color/text_dark"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp" />
 
-                <ImageView
-                    android:id="@+id/fav_beach2"
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:src="@drawable/heart"
-                    android:tint="@color/red"
-                    android:layout_gravity="top|end"
-                    android:layout_margin="6dp"
-                    android:background="@drawable/circle_white_bg"
-                    android:padding="8dp" />
-            </FrameLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Unawatuna"
-                android:textColor="@color/text_dark"
-                android:textStyle="bold"
-                android:textSize="14sp"
-                android:layout_marginTop="8dp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/florida"
+                            android:textSize="13sp"
+                            android:textColor="@color/text_dark" />
+                    </LinearLayout>
+                </LinearLayout>
 
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:layout_marginTop="8dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
+                <!-- 3 -->
+                <LinearLayout
+                    android:layout_width="220dp"
                     android:layout_height="wrap_content"
-                    android:text="Galle, Sri Lanka"
-                    android:textSize="13sp"
-                    android:textColor="@color/text_dark" />
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/country_card">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="240dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="230dp"
+                            android:src="@drawable/unwatuna"
+                            android:scaleType="centerCrop"
+                            android:background="@drawable/rounded_image"
+                            android:clipToOutline="true"
+                            android:contentDescription="Unawatuna Beach" />
+
+                        <ImageView
+                            android:id="@+id/fav_beach2"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|end"
+                            android:layout_margin="6dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/unawatuna"
+                        android:textColor="@color/text_dark"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/galleSL"
+                            android:textSize="13sp"
+                            android:textColor="@color/text_dark" />
+                    </LinearLayout>
+
+                </LinearLayout>
 
             </LinearLayout>
+        </HorizontalScrollView>
 
-        </LinearLayout>
-
-    </LinearLayout>
-    </HorizontalScrollView>
-
+        <!-- ACTIVITIES TITLE -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -337,11 +342,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/seeAll"
-                android:textSize="16sp"/>
+                android:textSize="16sp" />
         </LinearLayout>
 
+        <!-- ACTIVITIES -->
         <HorizontalScrollView
-            android:id="@+id/countryScrollView2"
+            android:id="@+id/activitiesScrollView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
@@ -370,21 +376,23 @@
                         <ImageView
                             android:layout_width="match_parent"
                             android:layout_height="230dp"
-                            android:src="@drawable/dolphinWatching"
+                            android:src="@drawable/dolphin"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:clipToOutline="true"
+                            android:contentDescription="Dolphin Watching" />
 
                         <ImageView
                             android:id="@+id/fav_activities"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp" />
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
                     </FrameLayout>
 
                     <TextView
@@ -406,10 +414,9 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Veligandu Island Beach, Maldives"
+                            android:text="@string/veligandu"
                             android:textSize="13sp"
                             android:textColor="@color/text_dark" />
-
                     </LinearLayout>
 
                 </LinearLayout>
@@ -433,24 +440,26 @@
                             android:src="@drawable/Snorkeling"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:clipToOutline="true"
+                            android:contentDescription="Snorkeling" />
 
                         <ImageView
-                            android:id="@+id/fav_ella"
+                            android:id="@+id/fav_Snorkeling"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp" />
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
                     </FrameLayout>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Snorkeling"
+                        android:text="@string/Snorkeling"
                         android:textColor="@color/text_dark"
                         android:textStyle="bold"
                         android:textSize="14sp"
@@ -466,10 +475,9 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Mirissa Beach, Sri Lanka"
+                            android:text="@string/mirissabeach"
                             android:textSize="13sp"
                             android:textColor="@color/text_dark" />
-
                     </LinearLayout>
                 </LinearLayout>
 
@@ -492,24 +500,26 @@
                             android:src="@drawable/surfing"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:clipToOutline="true"
+                            android:contentDescription="Surfing" />
 
                         <ImageView
-                            android:id="@+id/fav_ella"
+                            android:id="@+id/fav_surfing"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp" />
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
                     </FrameLayout>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Surfing"
+                        android:text="@string/surf"
                         android:textColor="@color/text_dark"
                         android:textStyle="bold"
                         android:textSize="14sp"
@@ -525,10 +535,9 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Kuta Beach, Indonesia"
+                            android:text="@string/kutabeach"
                             android:textSize="13sp"
                             android:textColor="@color/text_dark" />
-
                     </LinearLayout>
 
                 </LinearLayout>
@@ -552,24 +561,26 @@
                             android:src="@drawable/kayak"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true" />
+                            android:clipToOutline="true"
+                            android:contentDescription="Glass Kayaking" />
 
                         <ImageView
-                            android:id="@+id/fav_ella"
+                            android:id="@+id/fav_kayak"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp" />
+                            android:padding="8dp"
+                            android:contentDescription="Favorite Icon" />
                     </FrameLayout>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Glass Kayak"
+                        android:text="@string/glass"
                         android:textColor="@color/text_dark"
                         android:textStyle="bold"
                         android:textSize="14sp"
@@ -585,16 +596,14 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="South Beach, USA"
+                            android:text="@string/southBeach"
                             android:textSize="13sp"
                             android:textColor="@color/text_dark" />
-
                     </LinearLayout>
 
                 </LinearLayout>
             </LinearLayout>
         </HorizontalScrollView>
 
-
     </LinearLayout>
-</ScrollView>
+</RelativeLayout>
