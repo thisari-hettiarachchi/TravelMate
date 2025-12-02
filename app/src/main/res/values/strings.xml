@@ -105,6 +105,7 @@
     <string name="toothRelic">Temple of the Sacred Tooth Relic</string>
 
     <string name="kandySL">Kandy, Sri Lanka</string>
+    <string name="amparaSL">Ampara District, Sri Lanka</string>
 
     <string name="religious">Religious Sites</string>
 
@@ -135,4 +136,12 @@
     <string name="dolphinWatching">Dolphin Watching</string>
 
     <string name="Snorkeling">Snorkeling</string>
+    <string name="mirissa">Mirissa, Sri Lanka</string>
+    <string name="price1">Price from $30 per adult</string>
+
+    <string name="knuckles">Knuckles Mountain Hiking</string>
+
+    <string name="recommend">Recommend</string>
+
+    <string name="waterRafting">Water Rafting in Kithulgala</string>
 </resources>

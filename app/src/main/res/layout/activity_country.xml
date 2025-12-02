@@ -132,7 +132,7 @@
             </LinearLayout>
 
 
-            <!-- Horizontal Scrollable Countries -->
+            <!-- Countries -->
             <HorizontalScrollView
                 android:id="@+id/countryScrollView"
                 android:layout_width="match_parent"
@@ -169,11 +169,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_colombo"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -221,11 +221,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_galle"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -271,11 +271,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_kandy"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -321,11 +321,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_sigiriya"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -381,7 +381,7 @@
             </LinearLayout>
 
 
-            <!-- Horizontal Scrollable Hotels -->
+            <!-- Hotels -->
             <HorizontalScrollView
                 android:id="@+id/hotelScrollView"
                 android:layout_width="match_parent"
@@ -397,7 +397,7 @@
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp">
 
-                    <!-- Hotel Card 1 -->
+                    <!-- Hotel 1 -->
                     <LinearLayout
                         android:layout_width="220dp"
                         android:layout_height="wrap_content"
@@ -419,11 +419,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_kandalama"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -476,7 +476,7 @@
                                     android:layout_width="60dp"
                                     android:layout_height="20dp"
                                     android:src="@drawable/rating"
-                                    android:tint="@color/yellow" />
+                                    app:tint="@color/yellow" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
@@ -504,7 +504,7 @@
                             android:layout_marginTop="8dp"
                             android:layout_gravity="center"
                             android:textSize="12sp"
-                            android:background="@drawable/rounded_button"
+                            android:background="@drawable/btn_rounded"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
                             android:text="@string/availability"
@@ -512,7 +512,7 @@
 
                     </LinearLayout>
 
-                    <!-- Hotel Card 2 -->
+                    <!-- Hotel 2 -->
                     <LinearLayout
                         android:layout_width="220dp"
                         android:layout_height="wrap_content"
@@ -619,7 +619,7 @@
                             android:layout_marginTop="8dp"
                             android:layout_gravity="center"
                             android:textSize="12sp"
-                            android:background="@drawable/rounded_button"
+                            android:background="@drawable/btn_rounded"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
                             android:text="@string/availability"
@@ -627,7 +627,7 @@
 
                     </LinearLayout>
 
-                    <!-- Hotel Card 3 -->
+                    <!-- Hotel 3 -->
                     <LinearLayout
                         android:layout_width="220dp"
                         android:layout_height="wrap_content"
@@ -734,7 +734,7 @@
                             android:layout_marginTop="8dp"
                             android:layout_gravity="center"
                             android:textSize="12sp"
-                            android:background="@drawable/rounded_button"
+                            android:background="@drawable/btn_rounded"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
                             android:text="@string/availability"
@@ -742,7 +742,7 @@
 
                     </LinearLayout>
 
-                    <!-- Hotel Card 4 -->
+                    <!-- Hotel 4 -->
                     <LinearLayout
                         android:layout_width="220dp"
                         android:layout_height="wrap_content"
@@ -849,7 +849,7 @@
                             android:layout_marginTop="8dp"
                             android:layout_gravity="center"
                             android:textSize="12sp"
-                            android:background="@drawable/rounded_button"
+                            android:background="@drawable/btn_rounded"
                             android:backgroundTint="@color/primary_blue"
                             android:padding="8dp"
                             android:text="@string/availability"
@@ -1092,7 +1092,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Mirissa, Sri Lanka"
+                                    android:text="@string/mirissa"
                                     android:textSize="13sp"
                                     android:textColor="@color/text_grey"
                                     android:layout_marginTop="8dp"/>
@@ -1261,7 +1261,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Price from $30 per adult"
+                            android:text="@string/price1"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:textStyle="bold"
@@ -1304,7 +1304,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Knuckles Mountain Hiking"
+                            android:text="@string/knuckles"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -1333,7 +1333,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Recommend"
+                                    android:text="@string/recommend"
                                     android:textSize="13sp"
                                     android:textColor="@color/blue_start" />
                             </LinearLayout>
@@ -1343,7 +1343,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Price from $30 per adult"
+                            android:text="@string/price1"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:textStyle="bold"
@@ -1386,7 +1386,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Water Rafting in Kithulgala"
+                            android:text="@string/waterRafting"
                             android:textColor="@color/text_dark"
                             android:textStyle="bold"
                             android:textSize="14sp"
@@ -1415,7 +1415,7 @@
                                 <TextView
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:text="Recommend"
+                                    android:text="@string/recommend"
                                     android:textSize="13sp"
                                     android:textColor="@color/blue_start" />
                             </LinearLayout>
@@ -1425,7 +1425,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Price from $30 per adult"
+                            android:text="@string/price1"
                             android:textColor="@color/text_dark"
                             android:textSize="14sp"
                             android:textStyle="bold"
