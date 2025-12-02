@@ -6,7 +6,6 @@
     android:background="@color/white"
     android:id="@+id/welcomeText">
 
-    <!-- Scroll Content -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -63,7 +62,7 @@
                 android:layout_marginLeft="10dp"
                 android:layout_marginRight="10dp"
                 android:gravity="center_vertical"
-                android:backgroundTint="#FFFFFF"
+                android:backgroundTint="@color/white"
                 android:elevation="4dp"
                 android:clipToPadding="false">
 
@@ -72,7 +71,7 @@
                     android:layout_width="22dp"
                     android:layout_height="22dp"
                     android:src="@drawable/search"
-                    app:tint="#000000"
+                    app:tint="@color/black"
                     android:layout_marginEnd="8dp"/>
 
                 <EditText

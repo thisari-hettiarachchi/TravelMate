@@ -18,7 +18,7 @@
         android:layout_marginLeft="10dp"
         android:layout_marginRight="10dp"
         android:gravity="center_vertical"
-        android:backgroundTint="#FFFFFF"
+        android:backgroundTint="@color/white"
         android:elevation="4dp"
         android:clipToPadding="false">
 
@@ -111,7 +111,7 @@
                         android:layout_height="wrap_content"
                         android:text="United Arab Emirates"
                         android:textSize="13sp"
-                        android:textColor="#777777"
+                        android:textColor="@color/text_grey"
                         android:layout_marginTop="8dp"/>
                 </LinearLayout>
 
@@ -154,7 +154,7 @@
                         android:layout_height="wrap_content"
                         android:text="Italy"
                         android:textSize="13sp"
-                        android:textColor="#777777"
+                        android:textColor="@color/text_grey"
                         android:layout_marginTop="8dp"/>
                 </LinearLayout>
 
@@ -197,7 +197,7 @@
                         android:layout_height="wrap_content"
                         android:text="France"
                         android:textSize="13sp"
-                        android:textColor="#777777"
+                        android:textColor="@color/text_grey"
                         android:layout_marginTop="8dp"/>
                 </LinearLayout>
 
@@ -240,7 +240,7 @@
                         android:layout_height="wrap_content"
                         android:text="United States"
                         android:textSize="13sp"
-                        android:textColor="#777777"
+                        android:textColor="@color/text_grey"
                         android:layout_marginTop="8dp"/>
                 </LinearLayout>
 
@@ -249,7 +249,6 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
