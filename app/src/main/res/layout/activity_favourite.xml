@@ -5,7 +5,7 @@
     android:background="@color/white"
     android:id="@+id/welcomeText">
 
-    <!-- Top header with back/notification -->
+    <!-- Top header -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -34,7 +34,7 @@
 
     </LinearLayout>
 
-    <!-- Horizontal Category Scroll -->
+    <!-- Category -->
     <HorizontalScrollView
         android:id="@+id/categoryScroll"
         android:layout_width="match_parent"
@@ -49,7 +49,7 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
-            <!-- Category Item: Hotels -->
+            <!-- Hotels -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="50dp"
@@ -76,7 +76,7 @@
                     android:gravity="center_vertical"/>
             </LinearLayout>
 
-            <!-- Category Item: Countries -->
+            <!-- Countries -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="50dp"
@@ -103,7 +103,7 @@
                     android:gravity="center_vertical"/>
             </LinearLayout>
 
-            <!-- Category Item: Destinations -->
+            <!-- Destinations -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="50dp"
@@ -130,7 +130,7 @@
                     android:gravity="center_vertical"/>
             </LinearLayout>
 
-            <!-- Category Item: Things to Do -->
+            <!-- Things to Do -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="50dp"
@@ -157,7 +157,7 @@
                     android:gravity="center_vertical"/>
             </LinearLayout>
 
-            <!-- Category Item: Must Experiences -->
+            <!-- Must Experiences -->
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="50dp"
@@ -188,7 +188,7 @@
         </LinearLayout>
     </HorizontalScrollView>
 
-    <!-- Favourite Items Grid -->
+    <!-- Favourite Items -->
     <GridLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -198,7 +198,6 @@
         android:layout_below="@id/categoryScroll"
         android:layout_marginTop="10dp">
 
-        <!-- Favourite Items (same as your code) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -215,14 +214,12 @@
                 android:background="@drawable/item_bg"
                 android:padding="10dp">
 
-                <!-- IMAGE -->
                 <ImageView
                     android:layout_width="110dp"
                     android:layout_height="match_parent"
                     android:src="@drawable/junglebeach"
                     android:scaleType="centerCrop" />
 
-                <!-- DETAILS -->
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
@@ -239,7 +236,6 @@
                         android:textColor="@color/text_dark"
                         android:textStyle="bold" />
 
-                    <!-- LOCATION -->
                     <LinearLayout
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -261,7 +257,6 @@
                             android:textColor="#777777" />
                     </LinearLayout>
 
-                    <!-- RATING -->
                     <LinearLayout
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -285,7 +280,6 @@
 
                 </LinearLayout>
 
-                <!-- FAVOURITE ICON -->
                 <ImageView
                     android:layout_width="20dp"
                     android:layout_height="20dp"
@@ -305,14 +299,12 @@
                 android:background="@drawable/item_bg"
                 android:padding="10dp">
 
-                <!-- IMAGE -->
                 <ImageView
                     android:layout_width="110dp"
                     android:layout_height="match_parent"
                     android:src="@drawable/sanfrancisco"
                     android:scaleType="centerCrop" />
 
-                <!-- DETAILS -->
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
@@ -350,7 +342,6 @@
                             android:textColor="#777777" />
                     </LinearLayout>
 
-                    <!-- RATING -->
                     <LinearLayout
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -373,7 +364,6 @@
                     </LinearLayout>
                 </LinearLayout>
 
-                <!--  FAVOURITE ICON -->
                 <ImageView
                     android:layout_width="20dp"
                     android:layout_height="20dp"
