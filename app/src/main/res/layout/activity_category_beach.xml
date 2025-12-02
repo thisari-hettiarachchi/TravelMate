@@ -59,8 +59,7 @@
                 android:layout_width="22dp"
                 android:layout_height="22dp"
                 android:src="@drawable/search"
-                android:layout_marginEnd="8dp"
-                android:contentDescription="search icon" />
+                android:layout_marginEnd="8dp"/>
 
             <EditText
                 android:id="@+id/search_bar"
@@ -160,7 +159,7 @@
                     android:layout_width="30dp"
                     android:layout_height="30dp"
                     android:src="@drawable/heart"
-                    android:tint="@color/red"
+                    app:tint="@color/red"
                     android:layout_gravity="top|end"
                     android:layout_margin="6dp"
                     android:background="@drawable/circle_white_bg"
