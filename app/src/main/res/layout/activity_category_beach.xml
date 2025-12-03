@@ -153,8 +153,7 @@
                             android:src="@drawable/arugambay"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Arugam Bay" />
+                            android:clipToOutline="true"/>
 
                         <ImageView
                             android:id="@+id/fav_beach"
@@ -165,8 +164,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -214,8 +212,7 @@
                             android:src="@drawable/clearwater"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Clearwater Beach" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_beach1"
@@ -226,8 +223,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -274,8 +270,7 @@
                             android:src="@drawable/unwatuna"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Unawatuna Beach" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_beach2"
@@ -286,8 +281,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -379,8 +373,7 @@
                             android:src="@drawable/dolphin"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Dolphin Watching" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_activities"
@@ -391,8 +384,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -437,11 +429,10 @@
                         <ImageView
                             android:layout_width="match_parent"
                             android:layout_height="230dp"
-                            android:src="@drawable/Snorkeling"
+                            android:src="@drawable/snorkeling"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Snorkeling" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_Snorkeling"
@@ -452,8 +443,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -500,8 +490,7 @@
                             android:src="@drawable/surfing"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Surfing" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_surfing"
@@ -512,8 +501,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp" />
                     </FrameLayout>
 
                     <TextView
@@ -561,8 +549,7 @@
                             android:src="@drawable/kayak"
                             android:scaleType="centerCrop"
                             android:background="@drawable/rounded_image"
-                            android:clipToOutline="true"
-                            android:contentDescription="Glass Kayaking" />
+                            android:clipToOutline="true" />
 
                         <ImageView
                             android:id="@+id/fav_kayak"
@@ -573,8 +560,7 @@
                             android:layout_gravity="top|end"
                             android:layout_margin="6dp"
                             android:background="@drawable/circle_white_bg"
-                            android:padding="8dp"
-                            android:contentDescription="Favorite Icon" />
+                            android:padding="8dp"/>
                     </FrameLayout>
 
                     <TextView

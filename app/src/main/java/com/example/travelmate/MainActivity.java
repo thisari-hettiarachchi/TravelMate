@@ -45,5 +45,12 @@ public class MainActivity extends AppCompatActivity {
             intent.putExtra("country_name", "Sri Lanka");
             startActivity(intent);
         });
+
+        // Click listener for Beach card
+        View beachCard = findViewById(R.id.categoryBeach);
+        beachCard.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, CategoryBeachActivity.class);
+            startActivity(intent);
+        });
     }
 }
