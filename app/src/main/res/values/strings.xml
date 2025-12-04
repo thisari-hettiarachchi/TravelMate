@@ -164,4 +164,18 @@
     <string name="glass">Glass Kayak</string>
 
     <string name="southBeach">South Beach, USA</string>
+
+    <string name="account">Account</string>
+
+    <string name="communication">Communication</string>
+
+    <string name="notifications">Notifications</string>
+
+    <string name="manageAccount">Manage Account</string>
+
+    <string name="profile">Profile</string>
+
+    <string name="preference">Preference</string>
+
+    <string name="support">Support</string>
 </resources>
