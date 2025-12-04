@@ -18,7 +18,6 @@
         android:layout_marginTop="30dp"
         android:textColor="@color/black"/>
 
-    <!-- Scroll area for sections -->
     <ScrollView
         android:id="@+id/scrollSettings"
         android:layout_width="match_parent"
@@ -31,7 +30,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- Communication Heading -->
+            <!-- Communication -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -70,7 +69,7 @@
                     android:src="@drawable/right" />
             </LinearLayout>
 
-            <!-- Manage Account Heading -->
+            <!-- Manage Account -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -81,7 +80,7 @@
                 android:paddingBottom="5dp"
                 android:textColor="@color/black"/>
 
-            <!-- Profile Row -->
+            <!-- Profile -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
@@ -109,7 +108,7 @@
                     android:src="@drawable/right" />
             </LinearLayout>
 
-            <!-- Preference Row -->
+            <!-- Preference -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
@@ -137,7 +136,7 @@
                     android:src="@drawable/right" />
             </LinearLayout>
 
-            <!-- Support Heading -->
+            <!-- Support -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -148,7 +147,7 @@
                 android:paddingBottom="5dp"
                 android:textColor="@color/black"/>
 
-            <!-- Support Row -->
+            <!-- Support -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
@@ -179,7 +178,6 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
