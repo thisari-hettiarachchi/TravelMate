@@ -2,7 +2,11 @@ package com.example.travelmate;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.KeyEvent;
 import android.view.View;
+import android.view.inputmethod.EditorInfo;
+import android.widget.EditText;
+import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
@@ -51,6 +55,20 @@ public class MainActivity extends AppCompatActivity {
         beachCard.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, CategoryBeachActivity.class);
             startActivity(intent);
+        });
+
+        EditText searchEditText = findViewById(R.id.search);
+        searchEditText.setOnEditorActionListener((v, actionId, event) -> {
+            if (actionId == EditorInfo.IME_ACTION_SEARCH) {
+                String countryName = searchEditText.getText().toString().trim();
+                if (!countryName.isEmpty()) {
+                    Intent intent = new Intent(MainActivity.this, CountryActivity.class);
+                    intent.putExtra("country_name", countryName);
+                    startActivity(intent);
+                }
+                return true;
+            }
+            return false;
         });
     }
 }

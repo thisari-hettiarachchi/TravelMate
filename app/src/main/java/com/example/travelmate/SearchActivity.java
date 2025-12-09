@@ -2,6 +2,10 @@ package com.example.travelmate;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.KeyEvent;
+import android.view.inputmethod.EditorInfo;
+import android.widget.EditText;
+import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
@@ -30,6 +34,20 @@ public class SearchActivity extends AppCompatActivity {
             } else if (itemId == R.id.nav_profile) {
                 startActivity(new Intent(this, ProfileActivity.class));
                 finish();
+                return true;
+            }
+            return false;
+        });
+
+        EditText searchEditText = findViewById(R.id.search);
+        searchEditText.setOnEditorActionListener((v, actionId, event) -> {
+            if (actionId == EditorInfo.IME_ACTION_SEARCH) {
+                String countryName = searchEditText.getText().toString().trim();
+                if (!countryName.isEmpty()) {
+                    Intent intent = new Intent(SearchActivity.this, CountryActivity.class);
+                    intent.putExtra("country_name", countryName);
+                    startActivity(intent);
+                }
                 return true;
             }
             return false;
