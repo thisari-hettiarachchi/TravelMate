@@ -26,7 +26,7 @@ public class CategoryBeachActivity extends AppCompatActivity {
         // Favorite icons
         findViewById(R.id.fav_icon_arugambay).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Arugam Bay", R.drawable.arugambay, "Ampara, Sri Lanka")));
         findViewById(R.id.fav_icon_clearwater).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Clearwater Beach", R.drawable.clearwater, "Florida, USA")));
-        findViewById(R.id.fav_icon_unawatuna).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Unawatuna", R.drawable.unwatuna, "Galle, Sri Lanka")));
+        findViewById(R.id.fav_icon_unawatuna).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Unawatuna", R.drawable.unawatuna, "Galle, Sri Lanka")));
         findViewById(R.id.fav_icon_dolphin).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Dolphin Watching", R.drawable.dolphin, "Veligandu, Maldives")));
         findViewById(R.id.fav_icon_snorkeling).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Snorkeling", R.drawable.snorkeling, "Mirissa Beach, Sri Lanka")));
         findViewById(R.id.fav_icon_surfing).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Surfing", R.drawable.surfing, "Kuta Beach, Bali")));
