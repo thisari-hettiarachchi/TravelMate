@@ -48,6 +48,8 @@ public class MainActivity extends AppCompatActivity {
         sriLankaCard.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, CountryActivity.class);
             intent.putExtra("country_name", "Sri Lanka");
+            intent.putExtra("country_image", R.drawable.srilanka);
+            intent.putExtra("country_location", "Sri Lanka");
             startActivity(intent);
         });
 
@@ -65,6 +67,7 @@ public class MainActivity extends AppCompatActivity {
                 if (!countryName.isEmpty()) {
                     Intent intent = new Intent(MainActivity.this, CountryActivity.class);
                     intent.putExtra("country_name", countryName);
+                    // You may want to pass a default image and location as well
                     startActivity(intent);
                 }
                 return true;
@@ -73,8 +76,8 @@ public class MainActivity extends AppCompatActivity {
         });
 
         // Favorite icons
-        findViewById(R.id.fav_icon).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Ella")));
-        findViewById(R.id.fav_maldives).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Maldives")));
+        findViewById(R.id.fav_icon_ella).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Ella", R.drawable.ella, "Ella, Sri Lanka")));
+        findViewById(R.id.fav_icon_maldives).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Maldives", R.drawable.maldives, "Maldives")));
     }
 
     private void toggleFavorite(ImageView imageView, FavoriteItem item) {

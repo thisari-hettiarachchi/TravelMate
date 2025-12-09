@@ -30,6 +30,8 @@ public class FavoritesAdapter extends RecyclerView.Adapter<FavoritesAdapter.Favo
     public void onBindViewHolder(@NonNull FavoriteViewHolder holder, int position) {
         FavoriteItem item = favoriteItems.get(position);
         holder.itemName.setText(item.getItemName());
+        holder.itemImage.setImageResource(item.getItemImage());
+        holder.itemLocation.setText(item.getItemLocation());
         holder.favIcon.setOnClickListener(v -> {
             FavoriteManager.getInstance().removeFavorite(item);
             favoriteItems.remove(position);
@@ -44,11 +46,15 @@ public class FavoritesAdapter extends RecyclerView.Adapter<FavoritesAdapter.Favo
 
     static class FavoriteViewHolder extends RecyclerView.ViewHolder {
         TextView itemName;
+        ImageView itemImage;
+        TextView itemLocation;
         ImageView favIcon;
 
         public FavoriteViewHolder(@NonNull View itemView) {
             super(itemView);
             itemName = itemView.findViewById(R.id.itemName);
+            itemImage = itemView.findViewById(R.id.itemImage);
+            itemLocation = itemView.findViewById(R.id.itemLocation);
             favIcon = itemView.findViewById(R.id.fav_icon);
         }
     }

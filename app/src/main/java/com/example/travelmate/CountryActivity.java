@@ -12,6 +12,8 @@ import androidx.appcompat.app.AppCompatActivity;
 public class CountryActivity extends AppCompatActivity implements View.OnClickListener {
 
     private String countryName;
+    private int countryImage;
+    private String countryLocation;
     private ImageView favIcon;
 
     @Override
@@ -19,16 +21,20 @@ public class CountryActivity extends AppCompatActivity implements View.OnClickLi
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_country);
 
-        // Get country name from Intent
-        countryName = getIntent().getStringExtra("country_name");
+        // Get country data from Intent
+        Intent intent = getIntent();
+        countryName = intent.getStringExtra("country_name");
+        countryImage = intent.getIntExtra("country_image", 0);
+        countryLocation = intent.getStringExtra("country_location");
+
         TextView countryTextView = findViewById(R.id.countryName);
         countryTextView.setText(countryName);
 
         // Back icon: Go to MainActivity
         ImageView backIcon = findViewById(R.id.backIcon);
         backIcon.setOnClickListener(v -> {
-            Intent intent = new Intent(CountryActivity.this, MainActivity.class);
-            startActivity(intent);
+            Intent mainIntent = new Intent(CountryActivity.this, MainActivity.class);
+            startActivity(mainIntent);
             finish();
         });
 
@@ -37,19 +43,23 @@ public class CountryActivity extends AppCompatActivity implements View.OnClickLi
         favIcon.setOnClickListener(this);
 
         // Initialize favorite icon state
-        FavoriteItem favoriteItem = new FavoriteItem(countryName);
-        if (FavoriteManager.getInstance().isFavorite(favoriteItem)) {
-            favIcon.setImageResource(R.drawable.favourite1); // Already favorite
-        } else {
-            favIcon.setImageResource(R.drawable.favourite); // Not favorite
+        if (countryName != null && countryLocation != null) {
+            FavoriteItem favoriteItem = new FavoriteItem(countryName, countryImage, countryLocation);
+            if (FavoriteManager.getInstance().isFavorite(favoriteItem)) {
+                favIcon.setImageResource(R.drawable.favourite1); // Already favorite
+            } else {
+                favIcon.setImageResource(R.drawable.favourite); // Not favorite
+            }
         }
     }
 
     @Override
     public void onClick(View v) {
         if (v.getId() == R.id.fav_icon) {
-            FavoriteItem favoriteItem = new FavoriteItem(countryName);
-            toggleFavorite((ImageView) v, favoriteItem);
+            if (countryName != null && countryLocation != null) {
+                FavoriteItem favoriteItem = new FavoriteItem(countryName, countryImage, countryLocation);
+                toggleFavorite((ImageView) v, favoriteItem);
+            }
         }
     }
 
