@@ -162,7 +162,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_beach"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -221,7 +221,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_beach1"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -279,7 +279,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_beach2"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -383,7 +383,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_activities"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -441,7 +441,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_Snorkeling"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -498,7 +498,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_surfing"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -556,7 +556,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_kayak"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"

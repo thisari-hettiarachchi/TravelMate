@@ -2,11 +2,12 @@ package com.example.travelmate;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.KeyEvent;
 import android.view.View;
 import android.view.inputmethod.EditorInfo;
 import android.widget.EditText;
-import android.widget.TextView;
+import android.widget.ImageView;
+import android.widget.Toast;
+
 import androidx.appcompat.app.AppCompatActivity;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
@@ -70,5 +71,21 @@ public class MainActivity extends AppCompatActivity {
             }
             return false;
         });
+
+        // Favorite icons
+        findViewById(R.id.fav_icon).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Ella")));
+        findViewById(R.id.fav_maldives).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Maldives")));
+    }
+
+    private void toggleFavorite(ImageView imageView, FavoriteItem item) {
+        if (FavoriteManager.getInstance().isFavorite(item)) {
+            FavoriteManager.getInstance().removeFavorite(item);
+            imageView.setImageResource(R.drawable.favourite);
+            Toast.makeText(this, item.getItemName() + " removed from favorites", Toast.LENGTH_SHORT).show();
+        } else {
+            FavoriteManager.getInstance().addFavorite(item);
+            imageView.setImageResource(R.drawable.favourite1);
+            Toast.makeText(this, item.getItemName() + " added to favorites", Toast.LENGTH_SHORT).show();
+        }
     }
 }

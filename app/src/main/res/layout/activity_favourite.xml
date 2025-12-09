@@ -2,8 +2,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
-    android:id="@+id/welcomeText">
+    android:background="@color/white">
 
     <!-- Top header -->
     <LinearLayout
@@ -31,10 +30,9 @@
             android:textSize="18sp"
             android:textStyle="bold"
             android:textAlignment="center"/>
-
     </LinearLayout>
 
-    <!-- Category -->
+    <!-- Category Scroll -->
     <HorizontalScrollView
         android:id="@+id/categoryScroll"
         android:layout_width="match_parent"
@@ -48,6 +46,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
+
 
             <!-- Hotels -->
             <LinearLayout
@@ -188,200 +187,17 @@
         </LinearLayout>
     </HorizontalScrollView>
 
-    <!-- Favourite Items -->
-    <GridLayout
+    <!-- RecyclerView for Favorite Items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/favoritesRecyclerView"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:columnCount="2"
-        android:rowCount="3"
-        android:padding="16dp"
+        android:layout_height="match_parent"
         android:layout_below="@id/categoryScroll"
-        android:layout_marginTop="10dp">
+        android:layout_above="@id/bottomNavigation"
+        android:padding="16dp"
+        android:clipToPadding="false"/>
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp"
-            android:layout_marginTop="10dp">
-
-            <!-- Item 1 -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="120dp"
-                android:layout_marginBottom="15dp"
-                android:orientation="horizontal"
-                android:background="@drawable/item_bg"
-                android:padding="10dp">
-
-                <ImageView
-                    android:layout_width="110dp"
-                    android:layout_height="match_parent"
-                    android:src="@drawable/junglebeach"
-                    android:scaleType="centerCrop"
-                    android:background="@drawable/rounded_image"
-                    android:clipToOutline="true"/>
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1"
-                    android:orientation="vertical"
-                    android:paddingLeft="12dp"
-                    android:gravity="center_vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/jungleBeach"
-                        android:textSize="15sp"
-                        android:textColor="@color/text_dark"
-                        android:textStyle="bold" />
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/location"
-                            android:layout_marginEnd="4dp" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/galleSL"
-                            android:textSize="13sp"
-                            android:textColor="#777777" />
-                    </LinearLayout>
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/star"
-                            android:layout_marginEnd="4dp" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/rating"
-                            android:textSize="13sp"
-                            android:textColor="#FFA500" />
-                    </LinearLayout>
-
-                </LinearLayout>
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/favourite1"
-                    android:layout_marginStart="10dp"
-                    app:tint="@color/red"
-                    android:gravity="center_vertical" />
-
-            </LinearLayout>
-
-            <!-- Item 2 -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="120dp"
-                android:layout_marginBottom="15dp"
-                android:orientation="horizontal"
-                android:background="@drawable/item_bg"
-                android:padding="10dp">
-
-                <ImageView
-                    android:layout_width="110dp"
-                    android:layout_height="match_parent"
-                    android:src="@drawable/sanfrancisco"
-                    android:scaleType="centerCrop"
-                    android:background="@drawable/rounded_image"
-                    android:clipToOutline="true"/>
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1"
-                    android:orientation="vertical"
-                    android:paddingLeft="12dp"
-                    android:gravity="center_vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="@string/sanFrancisco"
-                        android:textSize="15sp"
-                        android:textColor="@color/text_dark"
-                        android:textStyle="bold" />
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/location"
-                            android:layout_marginEnd="4dp" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/sanFranciscoUSA"
-                            android:textSize="13sp"
-                            android:textColor="#777777" />
-                    </LinearLayout>
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:layout_marginTop="8dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/star"
-                            android:layout_marginEnd="4dp" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/rating"
-                            android:textSize="13sp"
-                            android:textColor="#FFA500" />
-                    </LinearLayout>
-                </LinearLayout>
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/favourite1"
-                    android:layout_marginStart="10dp"
-                    app:tint="@color/red"
-                    android:gravity="center_vertical" />
-
-            </LinearLayout>
-
-        </LinearLayout>
-
-    </GridLayout>
-
+    <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
@@ -392,5 +208,4 @@
         app:labelVisibilityMode="unlabeled"
         app:itemBackground="@drawable/nav_item_bg"
         app:menu="@menu/bottom_nav_menu" />
-
 </RelativeLayout>

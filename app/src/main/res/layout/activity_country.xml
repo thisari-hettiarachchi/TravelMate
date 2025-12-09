@@ -55,7 +55,7 @@
                     android:layout_marginRight="20dp"/>
 
                 <ImageView
-                    android:id="@+id/favouriteIcon"
+                    android:id="@+id/countryFavouriteIcon"
                     android:layout_width="20dp"
                     android:layout_height="20dp"
                     android:src="@drawable/favourite"
@@ -169,7 +169,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_colombo"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -221,7 +221,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_galle"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -271,7 +271,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_kandy"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -321,7 +321,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_sigiriya"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -419,7 +419,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_kandalama"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -534,7 +534,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_sigiriyahotel"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -649,7 +649,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_kingsbury"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -764,7 +764,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_jetwing"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -973,7 +973,7 @@
                         </LinearLayout>
 
                         <ImageView
-                            android:id="@+id/fav_tooth"
+                            android:id="@+id/fav_icon"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
@@ -1041,7 +1041,7 @@
                         </LinearLayout>
 
                         <ImageView
-                            android:id="@+id/fav_pidurangala"
+                            android:id="@+id/fav_icon"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
@@ -1109,7 +1109,7 @@
                         </LinearLayout>
 
                         <ImageView
-                            android:id="@+id/fav_treehill"
+                            android:id="@+id/fav_icon"
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
@@ -1192,7 +1192,7 @@
                         android:layout_height="wrap_content"
                         android:orientation="vertical"
                         android:padding="10dp"
-                        android:layout_marginEnd="16dp"
+                        android.layout_marginEnd="16dp"
                         android:background="@drawable/country_card">
 
                         <FrameLayout
@@ -1208,7 +1208,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_yala"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -1290,7 +1290,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_knuckles"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
@@ -1372,7 +1372,7 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_rafting"
+                                android:id="@+id/fav_icon"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
