@@ -706,7 +706,7 @@
                                     android:layout_width="60dp"
                                     android:layout_height="20dp"
                                     android:src="@drawable/rating"
-                                    android:tint="#FFD700" />
+                                    app:tint="#FFD700" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
@@ -764,11 +764,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_jetwing"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -821,7 +821,7 @@
                                     android:layout_width="60dp"
                                     android:layout_height="20dp"
                                     android:src="@drawable/rating"
-                                    android:tint="#FFD700" />
+                                    app:tint="#FFD700" />
 
                                 <TextView
                                     android:layout_width="wrap_content"
@@ -977,7 +977,7 @@
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|start"
                             android:layout_margin="10dp"
                             android:background="@drawable/circle_white_bg"
@@ -1045,7 +1045,7 @@
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|start"
                             android:layout_margin="10dp"
                             android:background="@drawable/circle_white_bg"
@@ -1113,7 +1113,7 @@
                             android:layout_width="30dp"
                             android:layout_height="30dp"
                             android:src="@drawable/heart"
-                            android:tint="@color/red"
+                            app:tint="@color/red"
                             android:layout_gravity="top|start"
                             android:layout_margin="10dp"
                             android:background="@drawable/circle_white_bg"
@@ -1208,11 +1208,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_yala"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -1290,11 +1290,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_knuckles"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
@@ -1372,11 +1372,11 @@
                                 android:clipToOutline="true" />
 
                             <ImageView
-                                android:id="@+id/fav_ella"
+                                android:id="@+id/fav_rafting"
                                 android:layout_width="30dp"
                                 android:layout_height="30dp"
                                 android:src="@drawable/heart"
-                                android:tint="@color/red"
+                                app:tint="@color/red"
                                 android:layout_gravity="top|end"
                                 android:layout_margin="6dp"
                                 android:background="@drawable/circle_white_bg"
