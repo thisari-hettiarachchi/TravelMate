@@ -425,8 +425,7 @@
                         android:layout_height="wrap_content"
                         android:orientation="vertical"
                         android:padding="10dp"
-                        android:layout_marginEnd="16dp"
-                        android:background="@drawable/country_card">
+                        android:layout_marginEnd="16dp">
 
                         <FrameLayout
                             android:layout_width="match_parent"
@@ -483,8 +482,7 @@
                         android:layout_height="wrap_content"
                         android:orientation="vertical"
                         android:padding="10dp"
-                        android:layout_marginEnd="16dp"
-                        android:background="@drawable/country_card">
+                        android:layout_marginEnd="16dp">
 
                         <FrameLayout
                             android:layout_width="match_parent"
@@ -542,8 +540,7 @@
                         android:layout_height="wrap_content"
                         android:orientation="vertical"
                         android:padding="10dp"
-                        android:layout_marginEnd="16dp"
-                        android:background="@drawable/country_card">
+                        android:layout_marginEnd="16dp">
 
                         <FrameLayout
                             android:layout_width="match_parent"
