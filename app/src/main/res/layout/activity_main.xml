@@ -161,6 +161,7 @@
 
                     <!-- Country 2 -->
                     <LinearLayout
+                        android:id="@+id/countryIndia"
                         android:layout_width="140dp"
                         android:layout_height="160dp"
                         android:orientation="vertical"
@@ -188,6 +189,7 @@
 
                     <!-- Country 3 -->
                     <LinearLayout
+                        android:id="@+id/countryJapan"
                         android:layout_width="140dp"
                         android:layout_height="160dp"
                         android:orientation="vertical"
@@ -215,6 +217,7 @@
 
                     <!-- Country 4 -->
                     <LinearLayout
+                        android:id="@+id/countryAmerica"
                         android:layout_width="140dp"
                         android:layout_height="160dp"
                         android:orientation="vertical"

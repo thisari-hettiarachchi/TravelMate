@@ -22,20 +22,17 @@ public class FavouriteActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_favourite);
 
-        // Initialize RecyclerView
         RecyclerView recyclerView = findViewById(R.id.favoritesRecyclerView);
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
-        // Load favorite items from FavoriteManager
         favoriteItems = new ArrayList<>(FavoriteManager.getInstance().getFavoriteItems());
 
-        // Set adapter
         adapter = new FavoritesAdapter(favoriteItems);
         recyclerView.setAdapter(adapter);
 
-        // Setup BottomNavigationView
+
         BottomNavigationView bottomNavigationView = findViewById(R.id.bottomNavigation);
-        bottomNavigationView.setSelectedItemId(R.id.nav_favorites); // Highlight Favorites
+        bottomNavigationView.setSelectedItemId(R.id.nav_favorites);
 
         bottomNavigationView.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
@@ -64,7 +61,6 @@ public class FavouriteActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
 
-        // Refresh the list when activity resumes
         favoriteItems.clear();
         favoriteItems.addAll(FavoriteManager.getInstance().getFavoriteItems());
         adapter.notifyDataSetChanged();

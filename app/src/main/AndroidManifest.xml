@@ -10,6 +10,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar">
         <activity
+            android:name=".CategoryIslandActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryForestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryMountainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Country4Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Country3Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Country2Activity"
+            android:exported="false" />
+        <activity
             android:name=".CategoryBeachActivity"
             android:exported="false" />
         <activity

@@ -21,7 +21,7 @@ public class CountryActivity extends AppCompatActivity implements View.OnClickLi
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_country);
 
-        // Get country data from Intent
+        // Get country data
         Intent intent = getIntent();
         countryName = intent.getStringExtra("country_name");
         countryImage = intent.getIntExtra("country_image", 0);
@@ -30,7 +30,7 @@ public class CountryActivity extends AppCompatActivity implements View.OnClickLi
         TextView countryTextView = findViewById(R.id.countryName);
         countryTextView.setText(countryName);
 
-        // Back icon: Go to MainActivity
+        // Go to MainActivity
         ImageView backIcon = findViewById(R.id.backIcon);
         backIcon.setOnClickListener(v -> {
             Intent mainIntent = new Intent(CountryActivity.this, MainActivity.class);
@@ -42,13 +42,12 @@ public class CountryActivity extends AppCompatActivity implements View.OnClickLi
         favIcon = findViewById(R.id.countryFavouriteIcon);
         favIcon.setOnClickListener(this);
 
-        // Initialize favorite icon state
         if (countryName != null && countryLocation != null) {
             FavoriteItem favoriteItem = new FavoriteItem(countryName, countryImage, countryLocation);
             if (FavoriteManager.getInstance().isFavorite(favoriteItem)) {
-                favIcon.setImageResource(R.drawable.favourite1); // Already favorite
+                favIcon.setImageResource(R.drawable.favourite1);
             } else {
-                favIcon.setImageResource(R.drawable.favourite); // Not favorite
+                favIcon.setImageResource(R.drawable.favourite);
             }
         }
 

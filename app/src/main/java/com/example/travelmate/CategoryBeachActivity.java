@@ -15,7 +15,7 @@ public class CategoryBeachActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_category_beach);
 
-        // Back icon: Go back to MainActivity
+        // Go back to MainActivity
         ImageView backIcon = findViewById(R.id.backIcon);
         backIcon.setOnClickListener(v -> {
             Intent intent = new Intent(CategoryBeachActivity.this, MainActivity.class);
@@ -23,7 +23,6 @@ public class CategoryBeachActivity extends AppCompatActivity {
             finish();
         });
 
-        // Favorite icons
         findViewById(R.id.fav_icon_arugambay).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Arugam Bay", R.drawable.arugambay, "Ampara, Sri Lanka")));
         findViewById(R.id.fav_icon_clearwater).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Clearwater Beach", R.drawable.clearwater, "Florida, USA")));
         findViewById(R.id.fav_icon_unawatuna).setOnClickListener(v -> toggleFavorite((ImageView) v, new FavoriteItem("Unawatuna", R.drawable.unawatuna, "Galle, Sri Lanka")));

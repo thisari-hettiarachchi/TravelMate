@@ -35,7 +35,6 @@ public class OnboardingActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_onboarding);
 
-        // Local variables instead of fields
         ImageView onboardingImage = findViewById(R.id.onboardingImage);
         TextView titleText = findViewById(R.id.titleText);
         TextView descText = findViewById(R.id.descText);
@@ -45,7 +44,6 @@ public class OnboardingActivity extends AppCompatActivity {
         View dot2 = findViewById(R.id.dot2);
         View dot3 = findViewById(R.id.dot3);
 
-        // Update screen function
         Runnable updateOnboardingScreen = () -> {
             onboardingImage.setImageResource(images[currentPage]);
             titleText.setText(titles[currentPage]);
@@ -56,7 +54,6 @@ public class OnboardingActivity extends AppCompatActivity {
             dot3.setBackgroundResource(currentPage == 2 ? R.drawable.dot_active : R.drawable.dot_inactive);
         };
 
-        // Initial screen
         updateOnboardingScreen.run();
 
         // Continue button

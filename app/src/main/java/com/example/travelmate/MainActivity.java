@@ -53,6 +53,27 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        // Click listener for India card
+        View indiaCard = findViewById(R.id.countryIndia);
+        indiaCard.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, Country2Activity.class);
+            startActivity(intent);
+        });
+
+        // Click listener for Japan card
+        View japanCard = findViewById(R.id.countryJapan);
+        japanCard.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, Country3Activity.class);
+            startActivity(intent);
+        });
+
+        // Click listener for America card
+        View americaCard = findViewById(R.id.countryAmerica);
+        americaCard.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, Country4Activity.class);
+            startActivity(intent);
+        });
+
         // Click listener for Beach card
         View beachCard = findViewById(R.id.categoryBeach);
         beachCard.setOnClickListener(v -> {

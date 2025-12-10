@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white">
@@ -642,7 +643,7 @@
                             <ImageView
                                 android:layout_width="match_parent"
                                 android:layout_height="200dp"
-                                android:src="@drawable/tajCoromandel"
+                                android:src="@drawable/tajcoromandel"
                                 android:scaleType="centerCrop"
                                 android:background="@drawable/rounded_image"
                                 android:clipToOutline="true" />
@@ -816,7 +817,7 @@
                             <ImageView
                                 android:layout_width="110dp"
                                 android:layout_height="match_parent"
-                                android:src="@drawable/tajMahal"
+                                android:src="@drawable/tajmahal"
                                 android:scaleType="centerCrop"
                                 android:background="@drawable/rounded_image"
                                 android:clipToOutline="true" />
