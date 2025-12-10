@@ -1,0 +1,1015 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNavigation"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <!-- Top Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="80dp"
+                android:paddingHorizontal="16dp">
+
+                <ImageView
+                    android:id="@+id/backIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/left"
+                    android:layout_marginLeft="15dp"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="India"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textAlignment="center"/>
+
+                <ImageView
+                    android:id="@+id/shareIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/share"
+                    android:layout_marginLeft="5dp"
+                    android:clipToOutline="true"
+                    android:layout_marginRight="20dp"/>
+
+                <ImageView
+                    android:id="@+id/countryFavouriteIcon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/favourite"
+                    android:layout_marginLeft="15dp"
+                    android:clipToOutline="true" />
+
+            </LinearLayout>
+
+            <!-- Country Image -->
+            <ImageView
+                android:id="@+id/sriLankaImage"
+                android:layout_width="360dp"
+                android:layout_height="400dp"
+                android:layout_marginTop="24dp"
+                android:src="@drawable/japan1"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:layout_gravity="center"/>
+
+            <!-- Country Name and Description -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:paddingStart="25dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    android:id="@+id/countryName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Japan"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"
+                    android:textAlignment="viewStart"/>
+
+                <TextView
+                    android:id="@+id/countryDescription"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Japan is an island country in East Asia known for its modern cities, advanced technology, and rich traditional culture. It blends ancient temples, samurai history, and peaceful nature with futuristic trains, neon-lit streets, and innovative industries."
+                    android:textSize="14sp"
+                    android:layout_marginTop="6dp"
+                    android:textAlignment="viewStart"/>
+            </LinearLayout>
+
+            <!-- Destination Selection Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/destinations"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/seeAllDestinations"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/seeAll"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+
+            <!-- Countries -->
+            <HorizontalScrollView
+                android:id="@+id/countryScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:scrollbars="none"
+                android:overScrollMode="always">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <!-- 1 -->
+                    <LinearLayout
+                        android:layout_width="340dp"
+                        android:layout_height="280dp"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/kyoto"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_colombo"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Kyoto"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Kayoto Prefecture, Japan"
+                            android:textColor="@color/text_dark"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                    </LinearLayout>
+
+
+                    <!-- 2 -->
+                    <LinearLayout
+                        android:layout_width="340dp"
+                        android:layout_height="280dp"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/osaka"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_galle"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Osaka"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Osaka Prefecture, Japan"
+                            android:textColor="@color/text_dark"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                    <!-- 3 -->
+                    <LinearLayout
+                        android:layout_width="340dp"
+                        android:layout_height="280dp"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/sapporo"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_kandy"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sapporo"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hakkaido, Japan"
+                            android:textColor="@color/text_dark"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                    <!-- 4 -->
+                    <LinearLayout
+                        android:layout_width="340dp"
+                        android:layout_height="280dp"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="10dp">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/nagoya"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_sigiriya"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nagoya"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tokai, Japan"
+                            android:textColor="@color/text_dark"
+                            android:textSize="14sp"
+                            android:layout_marginTop="6dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+
+            <!-- Hotels Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/hotels"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/seeAllHotels"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/seeAll"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+
+            <!-- Hotels -->
+            <HorizontalScrollView
+                android:id="@+id/hotelScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:scrollbars="none"
+                android:overScrollMode="always">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <!-- Hotel 1 -->
+                    <LinearLayout
+                        android:layout_width="220dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/country_card">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/shiraume"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_kandalama"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Shiraume"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="8dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="8dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical"
+                                android:layout_marginEnd="50dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:src="@drawable/www"
+                                    android:layout_marginEnd="4dp" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/visit"
+                                    android:textSize="13sp"
+                                    android:textColor="#777777" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+                                <ImageView
+                                    android:layout_width="60dp"
+                                    android:layout_height="20dp"
+                                    android:src="@drawable/rating"
+                                    app:tint="@color/yellow" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/rating"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/text_dark"
+                                    android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/price"
+                            android:textColor="@color/primary_blue"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="6dp" />
+
+                        <Button
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:layout_gravity="center"
+                            android:textSize="12sp"
+                            android:background="@drawable/btn_rounded"
+                            android:backgroundTint="@color/primary_blue"
+                            android:padding="8dp"
+                            android:text="@string/availability"
+                            android:textColor="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <!-- Hotel 2 -->
+                    <LinearLayout
+                        android:layout_width="220dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/country_card">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/keio"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_hsigiriya"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Keio Plaza Hotel"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="8dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="8dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical"
+                                android:layout_marginEnd="45dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:src="@drawable/www"
+                                    android:layout_marginEnd="4dp" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/visit"
+                                    android:textSize="13sp"
+                                    android:textColor="#777777" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+                                <ImageView
+                                    android:layout_width="60dp"
+                                    android:layout_height="20dp"
+                                    android:src="@drawable/rating"
+                                    app:tint="@color/yellow" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/rating"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/text_dark"
+                                    android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/price"
+                            android:textColor="@color/primary_blue"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="6dp" />
+
+                        <Button
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:layout_gravity="center"
+                            android:textSize="12sp"
+                            android:background="@drawable/btn_rounded"
+                            android:backgroundTint="@color/primary_blue"
+                            android:padding="8dp"
+                            android:text="@string/availability"
+                            android:textColor="@android:color/white" />
+
+                    </LinearLayout>
+
+                    <!-- Hotel 3 -->
+                    <LinearLayout
+                        android:layout_width="220dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/country_card">
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="210dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:src="@drawable/park"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <ImageView
+                                android:id="@+id/fav_icon_kingsbury"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:src="@drawable/heart"
+                                app:tint="@color/red"
+                                android:layout_gravity="top|end"
+                                android:layout_margin="6dp"
+                                android:background="@drawable/circle_white_bg"
+                                android:padding="8dp" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Park Hotel"
+                            android:textColor="@color/text_dark"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:layout_marginTop="8dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="8dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical"
+                                android:layout_marginEnd="45dp">
+
+                                <ImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:src="@drawable/www"
+                                    android:layout_marginEnd="4dp" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/visit"
+                                    android:textSize="13sp"
+                                    android:textColor="#777777" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+                                <ImageView
+                                    android:layout_width="60dp"
+                                    android:layout_height="20dp"
+                                    android:src="@drawable/rating"
+                                    app:tint="#FFD700" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/rating"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/text_dark"
+                                    android:layout_marginStart="4dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Price from: $150/night"
+                            android:textColor="@color/primary_blue"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="6dp" />
+
+                        <Button
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:layout_gravity="center"
+                            android:textSize="12sp"
+                            android:background="@drawable/btn_rounded"
+                            android:backgroundTint="@color/primary_blue"
+                            android:padding="8dp"
+                            android:text="@string/availability"
+                            android:textColor="@android:color/white" />
+
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Things to Do Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/things"
+                    android:textColor="@color/text_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/seeAllThings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/seeAll"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/sub_things"
+                    android:textColor="@color/text_grey"
+                    android:textSize="12sp"
+                    android:paddingRight="50dp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Things -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:paddingBottom="90dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- item 1 -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginBottom="15dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/kinkakuji"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Kinkakuji Temple "
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Kyoto, Japan"
+                                    android:textSize="14sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Cultural Heritage Site"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/fav_icon_tooth"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
+
+                    </FrameLayout>
+
+                    <!-- item 2 -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginBottom="15dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/universal"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Universal Studios Japan"
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Osaka, Japan"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Entertainment Attraction"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/fav_icon_pidurangala"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
+
+                    </FrameLayout>
+
+                    <!-- item 3 -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginBottom="15dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="match_parent"
+                                android:src="@drawable/shrine"
+                                android:scaleType="centerCrop"
+                                android:background="@drawable/rounded_image"
+                                android:clipToOutline="true" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:paddingLeft="12dp"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Fushimi Inari-taisha Shrine"
+                                    android:textSize="15sp"
+                                    android:textColor="@color/text_dark"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Kyoto, Japan"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/text_grey"
+                                    android:layout_marginTop="8dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Religious Site"
+                                    android:textSize="13sp"
+                                    android:textColor="@color/blue_end"
+                                    android:layout_marginTop="8dp"/>
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/fav_icon_treehill"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/heart"
+                            app:tint="@color/red"
+                            android:layout_gravity="top|start"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/circle_white_bg"
+                            android:padding="8dp" />
+
+                    </FrameLayout>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
