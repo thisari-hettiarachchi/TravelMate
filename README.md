@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="TravelMate_ Explore the World" src="https://github.com/user-attachments/assets/e686fc51-5735-4890-97d4-a7d04ab7b223" />
 
 
 ## ✈️ TravelMate – Android Travel Discovery App
