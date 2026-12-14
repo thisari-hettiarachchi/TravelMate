@@ -156,10 +156,14 @@ Contributions, suggestions, and improvements are welcome!
 4. Push your branch.
 5. Open a Pull Request.
 
-## 📄 License
+⭐ If you find TravelMate interesting, consider giving the repository a star!
 
-No license has been specified yet. Add a `LICENSE` file if you intend to distribute the project under specific open-source terms.
+<div align="center">
 
----
+### ✈️ Explore More. Discover Places. Create Memories.
 
-⭐ If you like TravelMate, consider giving the repository a star!
+**Your next adventure starts with TravelMate!** 🌍
+
+Built with ❤️ using Java, Android SDK and XML.
+
+</div>
